@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/potassium_block",
+    "up": "chemicraft:block/potassium_block",
+    "north": "chemicraft:block/potassium_block",
+    "east": "chemicraft:block/potassium_block",
+    "south": "chemicraft:block/potassium_block",
+    "west": "chemicraft:block/potassium_block",
+    "particle": "chemicraft:block/potassium_block"
+  }
+}

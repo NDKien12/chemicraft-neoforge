@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:vanadinite",
+    "chemicraft:table_salt"
+  ],
+  "result": {
+    "id": "chemicraft:sodium_vanadate",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/rare_earth_block",
+    "particle": "chemicraft:block/rare_earth_block"
+  }
+}

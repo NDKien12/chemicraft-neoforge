@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:aluminum_foil",
+    "c": "minecraft:diamond",
+    "d": "chemicraft:carbon",
+    "e": "chemicraft:technetium_scrap"
+  },
+  "result": {
+    "id": "chemicraft:atomic_battery",
+    "count": 6
+  }
+}

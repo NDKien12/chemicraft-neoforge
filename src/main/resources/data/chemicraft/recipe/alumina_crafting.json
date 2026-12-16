@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:aluminum_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:alumina",
+    "count": 5
+  }
+}

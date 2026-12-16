@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "chemicraft:blocks/purple_pla_block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "chemicraft:purple_pla_block"
+        }
+      ]
+    }
+  ]
+}

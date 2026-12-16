@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:argentite",
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:silver_ingot",
+    "count": 2
+  }
+}

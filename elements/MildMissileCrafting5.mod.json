@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:Carbon",
+      "CUSTOM:BerylliumIngot",
+      "CUSTOM:Ethane"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:Carbon",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:BerylliumIngot",
+      "Items.GUNPOWDER",
+      "CUSTOM:Carbon",
+      "CUSTOM:Ethane",
+      "CUSTOM:BerylliumIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:Missile",
+    "name": "mild_missile_crafting_5",
+    "namespace": "mod"
+  }
+}

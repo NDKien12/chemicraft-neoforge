@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/arsenopyrite_ore",
+    "up": "chemicraft:block/arsenopyrite_ore",
+    "north": "chemicraft:block/arsenopyrite_ore",
+    "east": "chemicraft:block/arsenopyrite_ore",
+    "south": "chemicraft:block/arsenopyrite_ore",
+    "west": "chemicraft:block/arsenopyrite_ore",
+    "particle": "chemicraft:block/arsenopyrite_ore"
+  }
+}

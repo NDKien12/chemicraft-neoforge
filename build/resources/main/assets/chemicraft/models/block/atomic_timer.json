@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/timer",
+  "textures": {
+    "all": "chemicraft:block/timer",
+    "particle": "chemicraft:block/timer",
+    "0": "chemicraft:block/timer"
+  }
+}

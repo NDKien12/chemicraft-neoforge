@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:SodaLye"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:SodaLye",
+      "CUSTOM:ChlorineBottle",
+      "",
+      "CUSTOM:SodaLye",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:TableSalt",
+    "name": "salt_crafting_3",
+    "namespace": "mod"
+  }
+}

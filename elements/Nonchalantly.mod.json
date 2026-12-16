@@ -1,0 +1,20 @@
+{
+  "_fv": 92,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Nonchalantly",
+    "achievementDescription": "Obtain every noble gases",
+    "achievementIcon": "CUSTOM:AirSeperator",
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [],
+    "rewardXP": 0,
+    "achievementType": "goal",
+    "parent": "CUSTOM:Unconsciousness",
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"156\" y=\"47\"><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:HeliumBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:NeonBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ArgonBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:KryptonBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:XenonBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:RadonBottle</field></block></value></block></value><next><block type=\"item_in_inventory\"><value name=\"item\"><block type=\"item_predicate\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"0\"></mutation><field name=\"min\">1</field><field name=\"max\">64</field><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:Oganesson</field></block></value></block></value></block></next></block></next></block></next></block></next></block></next></block></next></block><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+  }
+}

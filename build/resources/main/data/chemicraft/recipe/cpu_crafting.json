@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:transistor",
+    "b": "chemicraft:aluminum_foil",
+    "c": "minecraft:redstone",
+    "d": "chemicraft:copper_foil"
+  },
+  "result": {
+    "id": "chemicraft:cpu",
+    "count": 1
+  }
+}

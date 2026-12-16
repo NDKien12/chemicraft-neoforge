@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "chemicraft:phosphorus",
+    "chemicraft:blue_led"
+  ],
+  "result": {
+    "id": "chemicraft:white_led",
+    "count": 1
+  }
+}

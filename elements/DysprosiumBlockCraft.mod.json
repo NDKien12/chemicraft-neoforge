@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:DysprosiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:DysprosiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfLanthanum",
+    "name": "dysprosium_block_craft",
+    "namespace": "mod"
+  }
+}

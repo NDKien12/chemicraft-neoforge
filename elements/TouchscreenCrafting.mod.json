@@ -1,0 +1,37 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 64,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:IndiumIngot",
+      "CUSTOM:Arsenic",
+      "CUSTOM:NitrogenBottle",
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:TinIngot",
+      "CUSTOM:GalliumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:NitrogenBottle",
+      "CUSTOM:IndiumIngot",
+      "CUSTOM:GalliumIngot",
+      "",
+      "CUSTOM:TinIngot",
+      "CUSTOM:Arsenic",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Touchscreen",
+    "name": "touchscreen_crafting",
+    "namespace": "mod"
+  }
+}

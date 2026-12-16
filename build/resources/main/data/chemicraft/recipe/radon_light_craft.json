@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:neon_light_stick",
+    "chemicraft:argon_light_stick"
+  ],
+  "result": {
+    "id": "chemicraft:radon_light_stick",
+    "count": 2
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_fv": 92,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 108,
+    "height": 192,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_router_1",
+          "text": "Router #1",
+          "isUndecorated": false,
+          "onClick": "Request1",
+          "width": 70,
+          "height": 20,
+          "x": 168,
+          "y": 71,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_router_2",
+          "text": "Router #2",
+          "isUndecorated": false,
+          "onClick": "Request2",
+          "width": 70,
+          "height": 20,
+          "x": 168,
+          "y": 98,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_router_3",
+          "text": "Router #3",
+          "isUndecorated": false,
+          "onClick": "Request3",
+          "width": 70,
+          "height": 20,
+          "x": 168,
+          "y": 125,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_router_4",
+          "text": "Router #4",
+          "isUndecorated": false,
+          "onClick": "Request4",
+          "width": 70,
+          "height": 20,
+          "x": 168,
+          "y": 152,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_send_request_to",
+          "text": {
+            "fixedValue": "Connect & "
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 168,
+          "y": 35,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_send_request_to1",
+          "text": {
+            "fixedValue": "Send Request To:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 168,
+          "y": 53,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
+      "snapOnGrid": true
+    }
+  }
+}

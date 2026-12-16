@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.TORCH",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:ChlorineBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:ChlorineBottle",
+      "",
+      "Items.TORCH",
+      "CUSTOM:StrontiumIngot",
+      "Items.TORCH",
+      "",
+      "Items.TORCH",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:RedTorch",
+    "name": "red_torch_crafting",
+    "namespace": "mod"
+  }
+}

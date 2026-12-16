@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "2": "cyclotron",
+        "3": "black_qled",
+        "5": "minecraft:gold_block"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/boron_block",
+    "up": "chemicraft:block/boron_block",
+    "north": "chemicraft:block/boron_block",
+    "east": "chemicraft:block/boron_block",
+    "south": "chemicraft:block/boron_block",
+    "west": "chemicraft:block/boron_block",
+    "particle": "chemicraft:block/boron_block"
+  }
+}

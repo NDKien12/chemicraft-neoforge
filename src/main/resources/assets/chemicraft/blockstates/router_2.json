@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chemicraft:block/router_2"
+    },
+    "facing=east": {
+      "model": "chemicraft:block/router_2",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chemicraft:block/router_2",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chemicraft:block/router_2",
+      "y": 270
+    }
+  }
+}

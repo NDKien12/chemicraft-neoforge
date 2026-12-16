@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:acetic_acid",
+    "chemicraft:ethanol",
+    "chemicraft:sulfuric_acid_catalyst"
+  ],
+  "result": {
+    "id": "chemicraft:ethyl_acetate",
+    "count": 2
+  }
+}

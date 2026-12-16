@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.TORCH",
+      "CUSTOM:CopperOxide",
+      "CUSTOM:SulfurTrioxide"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:SulfurTrioxide",
+      "",
+      "Items.TORCH",
+      "CUSTOM:CopperOxide",
+      "Items.TORCH",
+      "",
+      "Items.TORCH",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:GreenTorch",
+    "name": "green_torch_crafting",
+    "namespace": "mod"
+  }
+}

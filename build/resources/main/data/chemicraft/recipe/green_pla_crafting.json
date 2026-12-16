@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:polylactic_acid_plastic",
+    "b": "minecraft:green_dye"
+  },
+  "result": {
+    "id": "chemicraft:green_pla_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Users\SIGMA\Downloads\MCreator.EAP.2026.3.41718.Windows.64bit\MCreatorEAP2026341718\jdk\bin\java.exe
+ - -jar
+ - C:\Users\SIGMA\.mcreator\gradle\caches\modules-2\files-2.1\net.neoforged.installertools\installertools\4.0.17\d0e22dfef7eb7eeffa20fee4c393b3f7cad0323b\installertools-4.0.17-fatjar.jar
+ - --task
+ - PROCESS_MINECRAFT_JAR
+ - --input
+ - C:\Users\SIGMA\.mcreator\gradle\caches\neoformruntime\artifacts\minecraft_26.3_client.jar
+ - --input
+ - C:\Users\SIGMA\.mcreator\gradle\caches\neoformruntime\artifacts\minecraft_26.3_server.jar
+ - --output
+ - ./output.jar
+ - --no-mod-manifest
+ - --no-dist-annotations
+--------------------------------------------------------------------------------
+
+Task: PROCESS_MINECRAFT_JAR
+Using common thread-pool with parallelism 7
+load minecraft_26.3_server.jar [1183ms]
+load minecraft_26.3_client.jar [1259ms]
+Merged 32876 entries (15223 client-only, 0 server-only)
+merge jars [13ms]
+write output file [3143ms]
+overall work [4473ms]

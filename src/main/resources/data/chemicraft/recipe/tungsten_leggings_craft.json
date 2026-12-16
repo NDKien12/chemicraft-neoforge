@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:diamond_leggings",
+  "base": "chemicraft:tungsten_ingot",
+  "addition": "chemicraft:tantalum_ingot",
+  "result": {
+    "id": "chemicraft:tungsten_leggings"
+  }
+}

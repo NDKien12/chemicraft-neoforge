@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/chromium_block",
+    "up": "chemicraft:block/chromium_block",
+    "north": "chemicraft:block/chromium_block",
+    "east": "chemicraft:block/chromium_block",
+    "south": "chemicraft:block/chromium_block",
+    "west": "chemicraft:block/chromium_block",
+    "particle": "chemicraft:block/chromium_block"
+  }
+}

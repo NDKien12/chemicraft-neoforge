@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "chemicraft:selenium",
+    "minecraft:redstone",
+    "chemicraft:transistor",
+    "chemicraft:cadmium_ingot",
+    "chemicraft:blue_led"
+  ],
+  "result": {
+    "id": "chemicraft:qled_screen",
+    "count": 1
+  }
+}

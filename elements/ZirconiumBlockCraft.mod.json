@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ZirconiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot",
+      "CUSTOM:ZirconiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfZirconium",
+    "name": "zirconium_block_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/phosphorus_block",
+    "up": "chemicraft:block/phosphorus_block",
+    "north": "chemicraft:block/phosphorus_block",
+    "east": "chemicraft:block/phosphorus_block",
+    "south": "chemicraft:block/phosphorus_block",
+    "west": "chemicraft:block/phosphorus_block",
+    "particle": "chemicraft:block/phosphorus_block"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "color=red": {
+      "model": "chemicraft:block/qled_screen_0"
+    },
+    "color=green": {
+      "model": "chemicraft:block/qled_screen_1"
+    },
+    "color=blue": {
+      "model": "chemicraft:block/qled_screen_2"
+    },
+    "color=black": {
+      "model": "chemicraft:block/qled_screen_3"
+    }
+  }
+}

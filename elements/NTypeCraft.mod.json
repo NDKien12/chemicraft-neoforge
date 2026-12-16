@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 32,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:Phosphorus"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:Phosphorus",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:SiliconIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:NTypeSemiconductor",
+    "name": "n_type_craft",
+    "namespace": "mod"
+  }
+}

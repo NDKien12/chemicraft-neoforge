@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PTypeSemiconductor",
+      "CUSTOM:NTypeSemiconductor",
+      "Items.REDSTONE",
+      "Blocks.GLASS_PANE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PTypeSemiconductor",
+      "Blocks.GLASS_PANE",
+      "CUSTOM:NTypeSemiconductor",
+      "CUSTOM:PTypeSemiconductor",
+      "Items.REDSTONE",
+      "CUSTOM:NTypeSemiconductor",
+      "CUSTOM:PTypeSemiconductor",
+      "Blocks.GLASS_PANE",
+      "CUSTOM:NTypeSemiconductor"
+    ],
+    "recipeReturnStack": "CUSTOM:Diode",
+    "name": "diode_crafting",
+    "namespace": "mod"
+  }
+}

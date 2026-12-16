@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 9,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Pentlandite",
+      "CUSTOM:PotassiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:Pentlandite",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:NickelIngot",
+    "name": "nickel_crafting_3",
+    "namespace": "mod"
+  }
+}

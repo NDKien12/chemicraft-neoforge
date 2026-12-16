@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/bauxite_block",
+    "up": "chemicraft:block/bauxite_block",
+    "north": "chemicraft:block/bauxite_block",
+    "east": "chemicraft:block/bauxite_block",
+    "south": "chemicraft:block/bauxite_block",
+    "west": "chemicraft:block/bauxite_block",
+    "particle": "chemicraft:block/bauxite_block"
+  }
+}

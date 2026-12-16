@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:nitrogen_dioxide",
+    "chemicraft:nitrogen_dioxide",
+    "chemicraft:nitrogen_dioxide"
+  ],
+  "result": {
+    "id": "chemicraft:nitric_acid",
+    "count": 3
+  }
+}

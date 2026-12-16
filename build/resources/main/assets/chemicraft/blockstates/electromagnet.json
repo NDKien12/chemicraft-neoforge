@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "axis=x,on=false": {
+      "model": "chemicraft:block/electromagnet_0",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,on=true": {
+      "model": "chemicraft:block/electromagnet_1",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,on=false": {
+      "model": "chemicraft:block/electromagnet_0"
+    },
+    "axis=y,on=true": {
+      "model": "chemicraft:block/electromagnet_1"
+    },
+    "axis=z,on=false": {
+      "model": "chemicraft:block/electromagnet_0",
+      "x": 90
+    },
+    "axis=z,on=true": {
+      "model": "chemicraft:block/electromagnet_1",
+      "x": 90
+    }
+  }
+}

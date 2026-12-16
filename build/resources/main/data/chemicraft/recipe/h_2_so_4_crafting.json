@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sulfur_trioxide",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:sulfuric_acid",
+    "count": 2
+  }
+}

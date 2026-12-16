@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:BlockOfPlastic",
+      "Items.DYE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "Items.DYE#1",
+      "Items.DYE#1",
+      "Items.DYE#1",
+      "Items.DYE#1",
+      "CUSTOM:BlockOfPlastic",
+      "Items.DYE#1",
+      "Items.DYE#1",
+      "Items.DYE#1",
+      "Items.DYE#1"
+    ],
+    "recipeReturnStack": "CUSTOM:RedPlastic",
+    "name": "red_plastic_block_craft",
+    "namespace": "mod"
+  }
+}

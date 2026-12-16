@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "a "
+  ],
+  "key": {
+    "a": "chemicraft:soda_lye",
+    "b": "chemicraft:carbonic_acid"
+  },
+  "result": {
+    "id": "chemicraft:washing_soda",
+    "count": 2
+  }
+}

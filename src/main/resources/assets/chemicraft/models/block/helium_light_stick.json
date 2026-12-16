@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/helium_light",
+  "textures": {
+    "all": "chemicraft:block/helium_light",
+    "particle": "chemicraft:block/helium_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/helium_light"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Chromite",
+      "CUSTOM:WashingSoda",
+      "CUSTOM:OxygenBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Chromite",
+      "CUSTOM:WashingSoda",
+      "CUSTOM:OxygenBottle",
+      "",
+      "CUSTOM:WashingSoda",
+      "CUSTOM:OxygenBottle",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SodiumChromate",
+    "name": "na_2_cr_4_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:carbonic_acid",
+    "chemicraft:soda_lye"
+  ],
+  "result": {
+    "id": "chemicraft:baking_soda",
+    "count": 1
+  }
+}

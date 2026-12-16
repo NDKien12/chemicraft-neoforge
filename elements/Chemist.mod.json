@@ -1,0 +1,12 @@
+{
+  "_fv": 92,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Chemist",
+    "pointOfInterest": "CUSTOM:ElectrolysisMachine",
+    "actionSound": "block.brewing_stand.brew",
+    "hat": "Partial",
+    "professionTextureFile": "chemist.png",
+    "zombifiedProfessionTextureFile": "chemist.png"
+  }
+}

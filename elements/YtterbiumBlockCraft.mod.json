@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:YtterbiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot",
+      "CUSTOM:YtterbiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfLanthanum",
+    "name": "ytterbium_block_craft",
+    "namespace": "mod"
+  }
+}

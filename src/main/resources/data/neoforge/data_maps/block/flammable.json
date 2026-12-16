@@ -1,0 +1,8 @@
+{
+  "values": {
+    "chemicraft:red_plastic": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    }
+  }
+}

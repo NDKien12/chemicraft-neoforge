@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/zinc_block",
+    "up": "chemicraft:block/zinc_block",
+    "north": "chemicraft:block/zinc_block",
+    "east": "chemicraft:block/zinc_block",
+    "south": "chemicraft:block/zinc_block",
+    "west": "chemicraft:block/zinc_block",
+    "particle": "chemicraft:block/zinc_block"
+  }
+}

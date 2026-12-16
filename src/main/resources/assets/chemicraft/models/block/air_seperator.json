@@ -1,0 +1,11 @@
+{
+  "parent": "chemicraft:custom/air_seperator",
+  "textures": {
+    "all": "chemicraft:block/crt",
+    "particle": "chemicraft:block/crt",
+    "0": "chemicraft:block/white_led",
+    "1": "minecraft:block/blue_concrete",
+    "2": "minecraft:block/anvil",
+    "4": "chemicraft:block/gray_plastic"
+  }
+}

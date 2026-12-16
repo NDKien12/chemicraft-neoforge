@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:carbon_dioxide"
+  ],
+  "result": {
+    "id": "chemicraft:carbonic_acid",
+    "count": 2
+  }
+}

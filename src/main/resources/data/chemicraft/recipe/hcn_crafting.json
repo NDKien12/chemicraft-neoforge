@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ammonia_bottle",
+    "chemicraft:methane",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:platinum_catalyst"
+  ],
+  "result": {
+    "id": "chemicraft:hydrogen_cyanide",
+    "count": 2
+  }
+}

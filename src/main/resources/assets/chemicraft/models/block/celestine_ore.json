@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/celestine_ore",
+    "up": "chemicraft:block/celestine_ore",
+    "north": "chemicraft:block/celestine_ore",
+    "east": "chemicraft:block/celestine_ore",
+    "south": "chemicraft:block/celestine_ore",
+    "west": "chemicraft:block/celestine_ore",
+    "particle": "chemicraft:block/celestine_ore"
+  }
+}

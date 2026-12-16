@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/crt_screen",
+    "up": "chemicraft:block/crt_screen",
+    "north": "chemicraft:block/crt_screen",
+    "east": "chemicraft:block/crt_screen",
+    "south": "chemicraft:block/crt_screen",
+    "west": "chemicraft:block/crt_screen",
+    "particle": "chemicraft:block/crt"
+  }
+}

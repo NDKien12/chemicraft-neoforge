@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/aluminum_block",
+    "up": "chemicraft:block/aluminum_block",
+    "north": "chemicraft:block/aluminum_block",
+    "east": "chemicraft:block/aluminum_block",
+    "south": "chemicraft:block/aluminum_block",
+    "west": "chemicraft:block/aluminum_block",
+    "particle": "chemicraft:block/aluminum_block"
+  }
+}

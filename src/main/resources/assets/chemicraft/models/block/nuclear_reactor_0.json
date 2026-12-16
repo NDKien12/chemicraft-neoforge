@@ -1,0 +1,12 @@
+{
+  "parent": "chemicraft:custom/nuclear_reactor_off",
+  "textures": {
+    "all": "chemicraft:block/nuclear_reactor_1",
+    "particle": "chemicraft:block/nuclear_reactor_1",
+    "0": "chemicraft:block/nuclear_reactor_1",
+    "1": "minecraft:block/anvil",
+    "2": "minecraft:block/black_concrete",
+    "3": "minecraft:block/cauldron_inner",
+    "4": "minecraft:block/blue_stained_glass"
+  }
+}

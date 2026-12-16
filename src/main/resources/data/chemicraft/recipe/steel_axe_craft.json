@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:iron_axe",
+  "base": "chemicraft:steel_ingot",
+  "addition": "chemicraft:borax",
+  "result": {
+    "id": "chemicraft:steel_axe"
+  }
+}

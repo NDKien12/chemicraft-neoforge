@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/monazite_ore",
+    "particle": "chemicraft:block/monazite_ore"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 15
+  },
+  "additional_wants": {
+    "id": "chemicraft:berkelium_nugget"
+  },
+  "gives": {
+    "id": "chemicraft:californium_nugget"
+  },
+  "max_uses": 32,
+  "xp": 2,
+  "reputation_discount": 0.05
+}

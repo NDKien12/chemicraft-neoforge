@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "white_led",
+        "1": "minecraft:blue_concrete",
+        "2": "minecraft:anvil",
+        "4": "gray_plastic"
+      }
+    }
+  }
+}

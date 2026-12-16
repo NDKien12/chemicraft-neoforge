@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/calcium_block",
+    "up": "chemicraft:block/calcium_block",
+    "north": "chemicraft:block/calcium_block",
+    "east": "chemicraft:block/calcium_block",
+    "south": "chemicraft:block/calcium_block",
+    "west": "chemicraft:block/calcium_block",
+    "particle": "chemicraft:block/calcium_block"
+  }
+}

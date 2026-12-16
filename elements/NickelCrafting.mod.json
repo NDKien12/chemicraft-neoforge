@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 9,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Pentlandite",
+      "CUSTOM:SodiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:Pentlandite",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:NickelIngot",
+    "name": "nickel_crafting",
+    "namespace": "mod"
+  }
+}

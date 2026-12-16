@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "chemicraft:tungsten"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "chemicraft:tungsten"
+      }
+    ]
+  }
+}

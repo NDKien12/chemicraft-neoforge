@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Uranium235",
+      "CUSTOM:Uranium238"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:Uranium238",
+      "",
+      "",
+      "CUSTOM:Uranium238",
+      "",
+      "",
+      "CUSTOM:Uranium235",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:NuclearFuelRod",
+    "name": "nuclear_fuel_rod_craft",
+    "namespace": "mod"
+  }
+}

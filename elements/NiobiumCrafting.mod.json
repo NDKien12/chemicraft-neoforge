@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Rust",
+      "CUSTOM:NiobiumPentoxide",
+      "CUSTOM:AluminumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:NiobiumPentoxide",
+      "CUSTOM:Rust",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:NiobiumPentoxide",
+      "",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:NiobiumPentoxide",
+      "",
+      "CUSTOM:AluminumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:NiobiumIngot",
+    "name": "niobium_crafting",
+    "namespace": "mod"
+  }
+}

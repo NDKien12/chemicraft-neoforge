@@ -1,0 +1,165 @@
+{
+  "_fv": 92,
+  "_type": "villagertrade",
+  "definition": {
+    "villagerProfession": "TOOLSMITH",
+    "trades": [
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 3,
+        "price2": "CUSTOM:YttriumIngot",
+        "countPrice2": 1,
+        "offer": "CUSTOM:ScandiumIngot",
+        "countOffer": 1,
+        "level": 2,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 2,
+        "offer": "CUSTOM:RutheniumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 2,
+        "offer": "CUSTOM:RhodiumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 2,
+        "offer": "CUSTOM:PalladiumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 2,
+        "price2": "CUSTOM:Sphalerite",
+        "countPrice2": 2,
+        "offer": "CUSTOM:IndiumIngot",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 1,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:AluminumFoil",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 4,
+        "price2": "Items.RAW_COPPER",
+        "countPrice2": 2,
+        "offer": "CUSTOM:TelluriumPowder",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 2,
+        "price2": "CUSTOM:ZirconiumIngot",
+        "countPrice2": 1,
+        "offer": "CUSTOM:HafniumIngot",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 1,
+        "offer": "CUSTOM:OsmiumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 1,
+        "offer": "CUSTOM:IridiumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 10,
+        "price2": "CUSTOM:SilverIngot",
+        "countPrice2": 1,
+        "offer": "CUSTOM:PlatinumIngot",
+        "countOffer": 1,
+        "level": 4,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 4,
+        "price2": "CUSTOM:Bauxite",
+        "countPrice2": 1,
+        "offer": "CUSTOM:GalliumIngot",
+        "countOffer": 1,
+        "level": 3,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 4,
+        "price2": "CUSTOM:CaesiumAlum",
+        "countPrice2": 2,
+        "offer": "CUSTOM:RubidiumIngot",
+        "countOffer": 1,
+        "level": 3,
+        "maxTrades": 32,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      }
+    ]
+  }
+}

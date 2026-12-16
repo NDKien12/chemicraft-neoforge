@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:tungsten_trioxide",
+    "chemicraft:hydrogen_bottle",
+    "chemicraft:hydrogen_bottle",
+    "chemicraft:hydrogen_bottle",
+    "chemicraft:hydrogen_bottle",
+    "chemicraft:hydrogen_bottle",
+    "chemicraft:hydrogen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:tungsten_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Rust",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TantalumPentoxide"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:TantalumPentoxide",
+      "CUSTOM:Rust",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TantalumPentoxide",
+      "",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TantalumPentoxide",
+      "",
+      "CUSTOM:AluminumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:TantalumIngot",
+    "name": "tantalum_crafting",
+    "namespace": "mod"
+  }
+}

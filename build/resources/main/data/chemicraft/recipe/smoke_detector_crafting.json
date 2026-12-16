@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cde",
+    " f "
+  ],
+  "key": {
+    "a": "chemicraft:polyvinyl_chloride_plastic",
+    "b": "chemicraft:americium_nugget",
+    "c": "chemicraft:lithium_ion_battery",
+    "d": "chemicraft:sensor_microchip",
+    "e": "minecraft:redstone",
+    "f": "chemicraft:silver_ingot"
+  },
+  "result": {
+    "id": "chemicraft:smoke_detector",
+    "count": 1
+  }
+}

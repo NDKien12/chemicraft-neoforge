@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aab",
+    "cdb",
+    "caa"
+  ],
+  "key": {
+    "a": "chemicraft:chromium_ingot",
+    "b": "chemicraft:molybdenum",
+    "c": "chemicraft:nickel_ingot",
+    "d": "chemicraft:block_of_steel"
+  },
+  "result": {
+    "id": "chemicraft:block_of_stainless_steel",
+    "count": 2
+  }
+}

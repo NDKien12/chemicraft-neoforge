@@ -1,0 +1,39 @@
+{
+  "_fv": 92,
+  "_type": "structure",
+  "definition": {
+    "structure": "abandoned_government_building",
+    "projection": "rigid",
+    "ignoredBlocks": [
+      "Blocks.STRUCTURE_BLOCK"
+    ],
+    "spacing": 100,
+    "separation": 40,
+    "restrictionBiomes": [
+      "plains",
+      "snowy_tundra",
+      "mutated_plains",
+      "meadow",
+      "birch_forest",
+      "forest",
+      "taiga",
+      "taiga_cold",
+      "savanna_rock",
+      "savanna",
+      "mutated_savanna",
+      "jungle",
+      "jungle_edge",
+      "bamboo_jungle"
+    ],
+    "terrainAdaptation": "bury",
+    "generationStep": "SURFACE_STRUCTURES",
+    "surfaceDetectionType": "MOTION_BLOCKING",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 0,
+    "startHeightMax": 128,
+    "size": 1,
+    "maxDistanceFromCenter": 64,
+    "jigsawPools": []
+  }
+}

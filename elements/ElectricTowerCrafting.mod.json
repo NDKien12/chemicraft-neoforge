@@ -1,0 +1,35 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:AluminumIngot",
+      "Items.REDSTONE",
+      "CUSTOM:LithiumIonBattery"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SteelIngot",
+      "Items.REDSTONE",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:LithiumIonBattery",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:AluminumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:ElectricTower",
+    "name": "electric_tower_crafting",
+    "namespace": "mod"
+  }
+}

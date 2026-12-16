@@ -1,0 +1,11 @@
+{
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "gives": {
+    "id": "chemicraft:aluminum_foil"
+  },
+  "max_uses": 32,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

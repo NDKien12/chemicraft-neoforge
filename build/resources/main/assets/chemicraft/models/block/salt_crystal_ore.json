@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/salt_crystal_ore",
+    "up": "chemicraft:block/salt_crystal_ore",
+    "north": "chemicraft:block/salt_crystal_ore",
+    "east": "chemicraft:block/salt_crystal_ore",
+    "south": "chemicraft:block/salt_crystal_ore",
+    "west": "chemicraft:block/salt_crystal_ore",
+    "particle": "chemicraft:block/salt_crystal_ore"
+  }
+}

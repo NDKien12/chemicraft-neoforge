@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:monazite_sulfate",
+    "chemicraft:ammonia_solution",
+    "chemicraft:ammonia_solution",
+    "chemicraft:ammonia_solution",
+    "chemicraft:ammonia_solution",
+    "chemicraft:ammonia_solution",
+    "chemicraft:ammonia_solution"
+  ],
+  "result": {
+    "id": "chemicraft:monazite_hydroxide",
+    "count": 2
+  }
+}

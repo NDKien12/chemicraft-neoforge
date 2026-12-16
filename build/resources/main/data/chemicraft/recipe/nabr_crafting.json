@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_ingot",
+    "chemicraft:bromine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:sodium_bromide",
+    "count": 2
+  }
+}

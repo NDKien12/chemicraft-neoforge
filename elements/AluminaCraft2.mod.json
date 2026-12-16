@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Bauxite",
+      "CUSTOM:PotashLye"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Bauxite",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye",
+      "CUSTOM:PotashLye"
+    ],
+    "recipeReturnStack": "CUSTOM:Alumina",
+    "name": "alumina_craft_2",
+    "namespace": "mod"
+  }
+}

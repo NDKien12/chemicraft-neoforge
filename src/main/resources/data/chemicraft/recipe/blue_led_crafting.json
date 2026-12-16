@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "ebd"
+  ],
+  "key": {
+    "a": "chemicraft:borosilicate_glass",
+    "b": "chemicraft:gallium_ingot",
+    "c": "minecraft:redstone",
+    "d": "chemicraft:nitrogen_bottle",
+    "e": "chemicraft:indium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:blue_led",
+    "count": 3
+  }
+}

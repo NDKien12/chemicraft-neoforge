@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:greenockite",
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:cadmium_ingot",
+    "count": 1
+  }
+}

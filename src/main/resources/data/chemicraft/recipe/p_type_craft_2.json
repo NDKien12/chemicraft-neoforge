@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:germanium",
+    "b": "chemicraft:boron_powder"
+  },
+  "result": {
+    "id": "chemicraft:p_type_semiconductor",
+    "count": 32
+  }
+}

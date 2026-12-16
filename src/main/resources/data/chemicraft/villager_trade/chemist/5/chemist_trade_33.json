@@ -1,0 +1,16 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 15
+  },
+  "additional_wants": {
+    "id": "chemicraft:radium_scrap",
+    "count": 2
+  },
+  "gives": {
+    "id": "chemicraft:radon_bottle"
+  },
+  "max_uses": 32,
+  "xp": 2,
+  "reputation_discount": 0.05
+}

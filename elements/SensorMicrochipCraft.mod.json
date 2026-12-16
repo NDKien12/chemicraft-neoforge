@@ -1,0 +1,35 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.REDSTONE",
+      "CUSTOM:Transistor",
+      "CUSTOM:Diode",
+      "CUSTOM:Resistor",
+      "Items.QUARTZ"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.REDSTONE",
+      "Items.REDSTONE",
+      "Items.REDSTONE",
+      "CUSTOM:Resistor",
+      "CUSTOM:Transistor",
+      "CUSTOM:Diode",
+      "Items.QUARTZ",
+      "Items.QUARTZ",
+      "Items.QUARTZ"
+    ],
+    "recipeReturnStack": "CUSTOM:SensorMicrochip",
+    "name": "sensor_microchip_craft",
+    "namespace": "mod"
+  }
+}

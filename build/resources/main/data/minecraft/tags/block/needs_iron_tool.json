@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "chemicraft:argentite_ore",
+    "chemicraft:block_of_stainless_steel",
+    "chemicraft:deepslate_argentite_ore",
+    "chemicraft:apatite_ore",
+    "chemicraft:used_nuclear_reactor",
+    "chemicraft:missile_launcher",
+    "chemicraft:block_of_apatite",
+    "chemicraft:deepslate_apatite_ore",
+    "chemicraft:deepslate_fluorite_ore",
+    "chemicraft:block_of_tungsten",
+    "chemicraft:block_of_tantalum",
+    "chemicraft:block_of_aquamarine",
+    "chemicraft:nuclear_reactor",
+    "chemicraft:block_of_rhenium",
+    "chemicraft:block_of_steel",
+    "chemicraft:deepslate_aquamarine_ore",
+    "chemicraft:block_of_silver",
+    "chemicraft:fluorite_ore",
+    "chemicraft:block_of_oxidized_steel",
+    "chemicraft:aquamarine_ore"
+  ]
+}

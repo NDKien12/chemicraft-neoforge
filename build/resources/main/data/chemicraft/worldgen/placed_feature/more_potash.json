@@ -1,0 +1,9 @@
+{
+  "feature": "chemicraft:more_potash",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 5
+    }
+  ]
+}

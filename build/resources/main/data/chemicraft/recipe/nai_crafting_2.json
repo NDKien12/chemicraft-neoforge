@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:soda_lye",
+    "chemicraft:iodine",
+    "chemicraft:soda_lye"
+  ],
+  "result": {
+    "id": "chemicraft:sodium_iodide",
+    "count": 1
+  }
+}

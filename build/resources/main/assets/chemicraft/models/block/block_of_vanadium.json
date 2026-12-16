@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/vanadium_block",
+    "up": "chemicraft:block/vanadium_block",
+    "north": "chemicraft:block/vanadium_block",
+    "east": "chemicraft:block/vanadium_block",
+    "south": "chemicraft:block/vanadium_block",
+    "west": "chemicraft:block/vanadium_block",
+    "particle": "chemicraft:block/vanadium_block"
+  }
+}

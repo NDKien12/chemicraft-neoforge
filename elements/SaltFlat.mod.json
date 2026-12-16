@@ -1,0 +1,133 @@
+{
+  "_fv": 92,
+  "_type": "biome",
+  "definition": {
+    "name": "Salt Flat",
+    "groundBlock": "CUSTOM:SaltBlock",
+    "undergroundBlock": "CUSTOM:SaltBlock",
+    "underwaterBlock": "Blocks.SAND#0",
+    "airColor": {
+      "value": -7421185,
+      "falpha": 0.0
+    },
+    "grassColor": {
+      "value": -4212907,
+      "falpha": 0.0
+    },
+    "foliageColor": {
+      "value": -5331926,
+      "falpha": 0.0
+    },
+    "dryFoliageColor": {
+      "value": -6062010,
+      "falpha": 0.0
+    },
+    "waterColor": {
+      "value": -9660176,
+      "falpha": 0.0
+    },
+    "ambientSound": "",
+    "additionsSound": "",
+    "music": "music.overworld.desert",
+    "moodSound": "",
+    "moodSoundDelay": 6000,
+    "spawnParticles": true,
+    "particleToSpawn": "WHITE_ASH",
+    "particlesProbability": 1.0,
+    "rainingPossibility": 0.0,
+    "temperature": 2.0,
+    "spawnBiome": true,
+    "spawnInCaves": false,
+    "spawnBiomeNether": false,
+    "genTemperature": {
+      "min": 0.4,
+      "max": 1.0
+    },
+    "genHumidity": {
+      "min": -1.0,
+      "max": -0.2
+    },
+    "genContinentalness": {
+      "min": 0.0,
+      "max": 0.8
+    },
+    "genErosion": {
+      "min": 0.3,
+      "max": 1.0
+    },
+    "genWeirdness": {
+      "min": -1.0,
+      "max": 1.0
+    },
+    "genDepth": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "treesPerChunk": 0,
+    "vanillaTreeType": "Default",
+    "treeType": 0,
+    "minHeight": 7,
+    "treeStem": "",
+    "treeBranch": "",
+    "treeVines": "",
+    "treeFruits": "",
+    "defaultFeatures": [
+      "Caves",
+      "Ores",
+      "MonsterRooms",
+      "DesertFeatures",
+      "Fossils",
+      "AmethystGeodes"
+    ],
+    "spawnStronghold": true,
+    "spawnMineshaft": true,
+    "spawnMineshaftMesa": true,
+    "spawnPillagerOutpost": true,
+    "villageType": "desert",
+    "spawnWoodlandMansion": false,
+    "spawnJungleTemple": false,
+    "spawnDesertPyramid": false,
+    "spawnSwampHut": false,
+    "spawnIgloo": false,
+    "spawnOceanMonument": true,
+    "spawnShipwreck": true,
+    "spawnShipwreckBeached": true,
+    "spawnBuriedTreasure": true,
+    "oceanRuinType": "WARM",
+    "spawnNetherBridge": false,
+    "spawnNetherFossil": false,
+    "spawnBastionRemnant": false,
+    "spawnEndCity": false,
+    "spawnRuinedPortal": "DESERT",
+    "spawnEntries": [
+      {
+        "entity": "EntityHusk",
+        "minGroup": 4,
+        "maxGroup": 4,
+        "weight": 2,
+        "spawnType": "monster"
+      },
+      {
+        "entity": "EntityRabbit",
+        "minGroup": 1,
+        "maxGroup": 4,
+        "weight": 2,
+        "spawnType": "creature"
+      },
+      {
+        "entity": "EntityParched",
+        "minGroup": 4,
+        "maxGroup": 4,
+        "weight": 2,
+        "spawnType": "monster"
+      },
+      {
+        "entity": "EntityCamelHusk",
+        "minGroup": 1,
+        "maxGroup": 2,
+        "weight": 2,
+        "spawnType": "monster"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "chemicraft:custom/router_4",
+  "textures": {
+    "all": "chemicraft:block/black_qled",
+    "particle": "chemicraft:block/black_qled",
+    "0": "chemicraft:block/black_qled",
+    "1": "chemicraft:block/nuclear_reactor_2",
+    "2": "chemicraft:block/blue_qled"
+  }
+}

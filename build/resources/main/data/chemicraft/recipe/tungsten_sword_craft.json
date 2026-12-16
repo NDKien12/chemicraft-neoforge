@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:diamond_sword",
+  "base": "chemicraft:tungsten_ingot",
+  "addition": "chemicraft:rhenium_ingot",
+  "result": {
+    "id": "chemicraft:tungsten_sword"
+  }
+}

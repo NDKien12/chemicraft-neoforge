@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:zinc_oxide",
+    "chemicraft:sulfuric_acid",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:zinc_ingot",
+    "count": 1
+  }
+}

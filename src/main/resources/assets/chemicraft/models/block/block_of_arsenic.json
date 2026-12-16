@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/arsenic_block",
+    "up": "chemicraft:block/arsenic_block",
+    "north": "chemicraft:block/arsenic_block",
+    "east": "chemicraft:block/arsenic_block",
+    "south": "chemicraft:block/arsenic_block",
+    "west": "chemicraft:block/arsenic_block",
+    "particle": "chemicraft:block/arsenic_block"
+  }
+}

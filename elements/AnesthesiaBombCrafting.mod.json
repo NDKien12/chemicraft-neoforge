@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:XenonBottle",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:AluminumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:XenonBottle",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:AnesthesiaBomb",
+    "name": "anesthesia_bomb_crafting",
+    "namespace": "mod"
+  }
+}

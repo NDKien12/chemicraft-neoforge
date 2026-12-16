@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.TORCH",
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:SodiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:ChlorineBottle",
+      "",
+      "Items.TORCH",
+      "CUSTOM:SodiumIngot",
+      "Items.TORCH",
+      "",
+      "Items.TORCH",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:YellowTorch",
+    "name": "yellow_torch_crafting",
+    "namespace": "mod"
+  }
+}

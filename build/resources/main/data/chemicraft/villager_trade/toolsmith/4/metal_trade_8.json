@@ -1,0 +1,15 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 10
+  },
+  "additional_wants": {
+    "id": "chemicraft:silver_ingot"
+  },
+  "gives": {
+    "id": "chemicraft:osmium_ingot"
+  },
+  "max_uses": 32,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

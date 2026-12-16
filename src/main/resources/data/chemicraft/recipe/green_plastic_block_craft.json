@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:green_dye",
+    "minecraft:green_dye",
+    "minecraft:green_dye",
+    "minecraft:green_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:green_dye",
+    "minecraft:green_dye",
+    "minecraft:green_dye",
+    "minecraft:green_dye"
+  ],
+  "result": {
+    "id": "chemicraft:green_plastic",
+    "count": 1
+  }
+}

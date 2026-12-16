@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "tin_can",
+        "1": "boron_block"
+      }
+    }
+  }
+}

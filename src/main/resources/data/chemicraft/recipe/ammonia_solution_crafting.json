@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:ammonia_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:ammonia_solution",
+    "count": 1
+  }
+}

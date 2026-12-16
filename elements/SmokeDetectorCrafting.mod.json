@@ -1,0 +1,36 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:AmericiumNugget",
+      "CUSTOM:LithiumIonBattery",
+      "Items.REDSTONE",
+      "CUSTOM:SilverIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:AmericiumNugget",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:LithiumIonBattery",
+      "CUSTOM:SensorMicrochip",
+      "Items.REDSTONE",
+      "",
+      "CUSTOM:SilverIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SmokeDetector",
+    "name": "smoke_detector_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Blasting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CaesiumAlum"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 100,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "blastingInputStack": "CUSTOM:CaesiumAlum",
+    "blastingReturnStack": "CUSTOM:CaesiumSulfate",
+    "name": "caesium_sulfate_blasting",
+    "namespace": "mod"
+  }
+}

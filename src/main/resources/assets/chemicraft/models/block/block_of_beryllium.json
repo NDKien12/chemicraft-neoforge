@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/beryllium_block",
+    "up": "chemicraft:block/beryllium_block",
+    "north": "chemicraft:block/beryllium_block",
+    "east": "chemicraft:block/beryllium_block",
+    "south": "chemicraft:block/beryllium_block",
+    "west": "chemicraft:block/beryllium_block",
+    "particle": "chemicraft:block/beryllium_block"
+  }
+}

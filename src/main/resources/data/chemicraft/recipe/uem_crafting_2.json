@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "chemicraft:titanium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:uranium_enrichment_machine",
+    "count": 1
+  }
+}

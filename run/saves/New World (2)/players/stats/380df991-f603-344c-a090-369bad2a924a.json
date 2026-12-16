@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 7990,
+      "minecraft:walk_one_cm": 8610,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 478,
+      "minecraft:play_time": 5951,
+      "minecraft:jump": 151,
+      "minecraft:time_since_death": 3979,
+      "minecraft:sprint_one_cm": 5494,
+      "minecraft:fall_one_cm": 2975,
+      "minecraft:swim_one_cm": 537,
+      "minecraft:total_world_time": 8048,
+      "minecraft:fly_one_cm": 60906,
+      "minecraft:walk_on_water_one_cm": 459,
+      "minecraft:deaths": 1
+    },
+    "minecraft:picked_up": {
+      "chemicraft:aquamarine": 2,
+      "minecraft:coal": 9,
+      "minecraft:cobblestone": 64,
+      "minecraft:raw_copper": 9
+    },
+    "minecraft:used": {
+      "chemicraft:nuclear_bomb": 3,
+      "minecraft:redstone_torch": 3,
+      "minecraft:crafting_table": 1,
+      "minecraft:cobblestone": 3
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:barium_ingot",
+    "chemicraft:sulfuric_acid"
+  ],
+  "result": {
+    "id": "chemicraft:baryte",
+    "count": 1
+  }
+}

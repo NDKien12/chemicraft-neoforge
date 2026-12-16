@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "adc",
+    "abc"
+  ],
+  "key": {
+    "a": "chemicraft:p_type_semiconductor",
+    "b": "minecraft:glass_pane",
+    "c": "chemicraft:n_type_semiconductor",
+    "d": "minecraft:redstone"
+  },
+  "result": {
+    "id": "chemicraft:diode",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:iron_shovel",
+  "base": "chemicraft:steel_ingot",
+  "addition": "chemicraft:borax",
+  "result": {
+    "id": "chemicraft:steel_shovel"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:potassium_ingot",
+    "chemicraft:chlorine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:potassium_chloride",
+    "count": 1
+  }
+}

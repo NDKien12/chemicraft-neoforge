@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sulfur_powder",
+    "chemicraft:rhenium_ingot",
+    "chemicraft:sulfur_powder"
+  ],
+  "result": {
+    "id": "chemicraft:rheniite",
+    "count": 1
+  }
+}

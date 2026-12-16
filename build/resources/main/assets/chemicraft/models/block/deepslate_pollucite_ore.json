@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/deepslate_pollucite_ore",
+    "particle": "chemicraft:block/deepslate_pollucite_ore"
+  }
+}

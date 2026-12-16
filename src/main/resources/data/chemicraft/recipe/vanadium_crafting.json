@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:calcium",
+    "chemicraft:vanadium_pentoxide"
+  ],
+  "result": {
+    "id": "chemicraft:vanadium_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AluminumFoil",
+      "Items.REDSTONE",
+      "Items.DIAMOND",
+      "CUSTOM:Carbon",
+      "CUSTOM:PlutoniumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.REDSTONE",
+      "",
+      "CUSTOM:AluminumFoil",
+      "Items.DIAMOND",
+      "CUSTOM:AluminumFoil",
+      "CUSTOM:Carbon",
+      "CUSTOM:PlutoniumIngot",
+      "CUSTOM:Carbon"
+    ],
+    "recipeReturnStack": "CUSTOM:AtomicBattery",
+    "name": "atomic_battery_crafting_3",
+    "namespace": "mod"
+  }
+}

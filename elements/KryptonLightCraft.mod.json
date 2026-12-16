@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:KryptonBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Blocks.GLASS_PANE",
+      "",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:KryptonBottle",
+      "Items.REDSTONE",
+      "",
+      "Blocks.GLASS_PANE",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:KryptonLightStick",
+    "name": "krypton_light_craft",
+    "namespace": "mod"
+  }
+}

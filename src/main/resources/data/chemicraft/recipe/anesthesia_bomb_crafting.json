@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "chemicraft:titanium_ingot",
+    "b": "chemicraft:aluminum_ingot",
+    "c": "chemicraft:xenon_bottle"
+  },
+  "result": {
+    "id": "chemicraft:anesthesia_bomb",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:caesium_ingot",
+    "chemicraft:sulfuric_acid",
+    "chemicraft:caesium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:caesium_sulfate",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/orange_plastic",
+    "particle": "chemicraft:block/orange_plastic"
+  }
+}

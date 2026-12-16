@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "chemicraft:block_of_manganese"
+  },
+  "result": {
+    "id": "chemicraft:manganese_ingot",
+    "count": 9
+  }
+}

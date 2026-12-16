@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:soda_lye",
+    "chemicraft:bromine_bottle",
+    "chemicraft:soda_lye"
+  ],
+  "result": {
+    "id": "chemicraft:sodium_bromide",
+    "count": 1
+  }
+}

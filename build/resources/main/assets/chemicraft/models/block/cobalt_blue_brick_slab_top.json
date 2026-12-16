@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "chemicraft:block/cobalt_blue_bricks",
+    "bottom": "chemicraft:block/cobalt_blue_bricks",
+    "top": "chemicraft:block/cobalt_blue_bricks",
+    "side": "chemicraft:block/cobalt_blue_bricks"
+  }
+}

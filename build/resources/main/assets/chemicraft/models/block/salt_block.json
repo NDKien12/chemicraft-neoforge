@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/salt_block",
+    "particle": "chemicraft:block/salt_block"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.REDSTONE",
+      "CUSTOM:ZincIngot",
+      "CUSTOM:Selenium",
+      "CUSTOM:BorosilicateGlass"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:BorosilicateGlass",
+      "",
+      "Items.REDSTONE",
+      "",
+      "CUSTOM:ZincIngot",
+      "CUSTOM:Selenium",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:BlueLED",
+    "name": "blue_led_crafting_2",
+    "namespace": "mod"
+  }
+}

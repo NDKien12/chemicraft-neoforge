@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/platinum_statue_1",
+  "textures": {
+    "all": "chemicraft:block/ruthenium_block",
+    "particle": "chemicraft:block/ruthenium_block",
+    "0": "chemicraft:block/ruthenium_block"
+  }
+}

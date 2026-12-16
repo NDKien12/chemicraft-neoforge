@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:carbon"
+  },
+  "result": {
+    "id": "chemicraft:block_of_carbon",
+    "count": 1
+  }
+}

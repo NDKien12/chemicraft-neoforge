@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:fluorine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:hydrofluoric_acid",
+    "count": 2
+  }
+}

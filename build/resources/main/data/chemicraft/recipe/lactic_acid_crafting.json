@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:hydrogen_cyanide",
+    "chemicraft:acetaldehyde",
+    "chemicraft:hydrochloric_acid",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:lactic_acid",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 2
+  },
+  "additional_wants": {
+    "id": "chemicraft:galena",
+    "count": 10
+  },
+  "gives": {
+    "id": "chemicraft:bismuth_ingot"
+  },
+  "max_uses": 32,
+  "xp": 2,
+  "reputation_discount": 0.05
+}

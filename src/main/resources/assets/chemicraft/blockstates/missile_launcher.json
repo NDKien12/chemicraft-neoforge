@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,on=true": {
+      "model": "chemicraft:block/missile_launcher_0"
+    },
+    "facing=north,on=false": {
+      "model": "chemicraft:block/missile_launcher_1"
+    },
+    "facing=east,on=true": {
+      "model": "chemicraft:block/missile_launcher_0",
+      "y": 90
+    },
+    "facing=east,on=false": {
+      "model": "chemicraft:block/missile_launcher_1",
+      "y": 90
+    },
+    "facing=south,on=true": {
+      "model": "chemicraft:block/missile_launcher_0",
+      "y": 180
+    },
+    "facing=south,on=false": {
+      "model": "chemicraft:block/missile_launcher_1",
+      "y": 180
+    },
+    "facing=west,on=true": {
+      "model": "chemicraft:block/missile_launcher_0",
+      "y": 270
+    },
+    "facing=west,on=false": {
+      "model": "chemicraft:block/missile_launcher_1",
+      "y": 270
+    }
+  }
+}

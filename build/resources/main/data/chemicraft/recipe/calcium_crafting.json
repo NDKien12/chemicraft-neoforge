@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_ingot",
+    "chemicraft:fluorite",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:calcium",
+    "count": 1
+  }
+}

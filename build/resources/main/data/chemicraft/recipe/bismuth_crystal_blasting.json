@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "chemicraft:block_of_bismuth",
+  "result": {
+    "id": "chemicraft:block_of_bismuth_crystal"
+  }
+}

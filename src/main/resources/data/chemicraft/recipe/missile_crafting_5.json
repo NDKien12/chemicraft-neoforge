@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "deb",
+    "fdg"
+  ],
+  "key": {
+    "a": "chemicraft:steel_ingot",
+    "b": "chemicraft:carbon",
+    "c": "chemicraft:sensor_microchip",
+    "d": "chemicraft:beryllium_ingot",
+    "e": "minecraft:gunpowder",
+    "f": "chemicraft:methane",
+    "g": "chemicraft:titanium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:missile",
+    "count": 1
+  }
+}

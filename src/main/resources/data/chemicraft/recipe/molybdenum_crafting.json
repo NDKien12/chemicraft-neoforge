@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:molybdenite",
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:molybdenum",
+    "count": 1
+  }
+}

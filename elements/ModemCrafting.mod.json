@@ -1,0 +1,36 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AluminumIngot",
+      "Items.REDSTONE",
+      "CUSTOM:RAM",
+      "CUSTOM:Transistor",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:PolyvinylChloridePlastic"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.REDSTONE",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "",
+      "CUSTOM:RAM",
+      "CUSTOM:AluminumIngot",
+      "",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:Transistor",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Modem",
+    "name": "modem_crafting",
+    "namespace": "mod"
+  }
+}

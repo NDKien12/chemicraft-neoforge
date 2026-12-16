@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "chemicraft:cadmium_ingot",
+    "b": "chemicraft:boron_powder"
+  },
+  "result": {
+    "id": "chemicraft:nuclear_control_rod",
+    "count": 1
+  }
+}

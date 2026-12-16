@@ -1,0 +1,39 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CaesiumIngot",
+      "Items.QUARTZ",
+      "Items.REDSTONE",
+      "CUSTOM:Transistor",
+      "CUSTOM:Resistor",
+      "CUSTOM:Diode",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:MagnetifiedRareEarthMagnet"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:AluminumIngot",
+      "Items.QUARTZ",
+      "CUSTOM:Transistor",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:CaesiumIngot",
+      "CUSTOM:Resistor",
+      "CUSTOM:MagnetifiedRareEarthMagnet",
+      "Items.REDSTONE",
+      "CUSTOM:Diode"
+    ],
+    "recipeReturnStack": "CUSTOM:AtomicTimer",
+    "name": "atomic_clock_crafting",
+    "namespace": "mod"
+  }
+}

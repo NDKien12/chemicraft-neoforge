@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/xenon_light",
+  "textures": {
+    "all": "chemicraft:block/xenon_light",
+    "particle": "chemicraft:block/xenon_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/xenon_light"
+  }
+}

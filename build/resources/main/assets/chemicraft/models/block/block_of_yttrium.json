@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/yttrium_block",
+    "up": "chemicraft:block/yttrium_block",
+    "north": "chemicraft:block/yttrium_block",
+    "east": "chemicraft:block/yttrium_block",
+    "south": "chemicraft:block/yttrium_block",
+    "west": "chemicraft:block/yttrium_block",
+    "particle": "chemicraft:block/yttrium_block"
+  }
+}

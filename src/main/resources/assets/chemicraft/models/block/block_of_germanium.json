@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/germanium_block",
+    "up": "chemicraft:block/germanium_block",
+    "north": "chemicraft:block/germanium_block",
+    "east": "chemicraft:block/germanium_block",
+    "south": "chemicraft:block/germanium_block",
+    "west": "chemicraft:block/germanium_block",
+    "particle": "chemicraft:block/germanium_block"
+  }
+}

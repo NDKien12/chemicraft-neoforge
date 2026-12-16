@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chemicraft:block/salt_block"
+    },
+    "facing=east": {
+      "model": "chemicraft:block/salt_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chemicraft:block/salt_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chemicraft:block/salt_block",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "chemicraft:block/salt_block",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "chemicraft:block/salt_block",
+      "x": 90
+    }
+  }
+}

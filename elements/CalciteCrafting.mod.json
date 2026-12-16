@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Chalk"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk",
+      "CUSTOM:Chalk"
+    ],
+    "recipeReturnStack": "Blocks.CALCITE",
+    "name": "calcite_crafting",
+    "namespace": "mod"
+  }
+}

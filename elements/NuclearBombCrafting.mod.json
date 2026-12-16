@@ -1,0 +1,35 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:PlutoniumIngot",
+      "CUSTOM:PoloniumScrap",
+      "Items.REDSTONE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:PoloniumScrap",
+      "CUSTOM:PlutoniumIngot",
+      "Items.REDSTONE",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:NuclearBomb",
+    "name": "nuclear_bomb_crafting",
+    "namespace": "mod"
+  }
+}

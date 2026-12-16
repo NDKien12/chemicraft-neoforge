@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/krypton_light",
+  "textures": {
+    "all": "chemicraft:block/krypton_light",
+    "particle": "chemicraft:block/krypton_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/krypton_light"
+  }
+}

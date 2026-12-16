@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:UraniumIngot",
+      "CUSTOM:FluorineBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:UraniumIngot",
+      "CUSTOM:FluorineBottle",
+      "CUSTOM:FluorineBottle",
+      "",
+      "CUSTOM:FluorineBottle",
+      "CUSTOM:FluorineBottle",
+      "",
+      "CUSTOM:FluorineBottle",
+      "CUSTOM:FluorineBottle"
+    ],
+    "recipeReturnStack": "CUSTOM:UraniumHexafluoride",
+    "name": "uf_6_crafting_2",
+    "namespace": "mod"
+  }
+}

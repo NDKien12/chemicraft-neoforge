@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/argon_light",
+  "textures": {
+    "all": "chemicraft:block/argon_light",
+    "particle": "chemicraft:block/argon_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/argon_light"
+  }
+}

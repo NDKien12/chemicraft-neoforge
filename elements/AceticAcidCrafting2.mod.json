@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:Ethanol",
+      "Items.POTATO"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Ethanol",
+      "CUSTOM:OxygenBottle",
+      "",
+      "Items.POTATO",
+      "CUSTOM:OxygenBottle",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:AceticAcid",
+    "name": "acetic_acid_crafting_2",
+    "namespace": "mod"
+  }
+}

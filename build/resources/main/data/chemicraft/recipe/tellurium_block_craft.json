@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:tellurium_powder"
+  },
+  "result": {
+    "id": "chemicraft:block_of_tellurium",
+    "count": 1
+  }
+}

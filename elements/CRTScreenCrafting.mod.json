@@ -1,0 +1,38 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:YttriumIngot",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:ZincIngot",
+      "Items.COPPER_INGOT",
+      "Items.REDSTONE",
+      "CUSTOM:SulfurPowder",
+      "CUSTOM:SiliconIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:YttriumIngot",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:ZincIngot",
+      "Items.REDSTONE",
+      "Items.COPPER_INGOT",
+      "CUSTOM:SulfurPowder",
+      "Blocks.GLASS",
+      "CUSTOM:SiliconIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:CRTScreen",
+    "name": "crt_screen_crafting",
+    "namespace": "mod"
+  }
+}

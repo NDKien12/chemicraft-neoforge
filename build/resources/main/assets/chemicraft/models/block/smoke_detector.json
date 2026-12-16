@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/smoke_detector",
+  "textures": {
+    "all": "chemicraft:block/aluminum_block",
+    "particle": "chemicraft:block/aluminum_block",
+    "0": "minecraft:block/white_concrete",
+    "2": "minecraft:block/polished_blackstone"
+  }
+}

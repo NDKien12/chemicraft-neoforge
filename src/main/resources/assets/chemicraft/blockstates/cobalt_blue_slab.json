@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "chemicraft:block/cobalt_blue_slab"
+    },
+    "type=top": {
+      "model": "chemicraft:block/cobalt_blue_slab_top"
+    },
+    "type=double": {
+      "model": "chemicraft:block/cobalt_blue_slab_full"
+    }
+  }
+}

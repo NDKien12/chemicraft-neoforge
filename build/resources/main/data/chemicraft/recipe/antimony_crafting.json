@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:stibnite",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:antimony_ingot",
+    "count": 1
+  }
+}

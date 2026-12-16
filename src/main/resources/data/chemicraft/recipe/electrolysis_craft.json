@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efg"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:lithium_ion_battery",
+    "c": "minecraft:coal",
+    "d": "minecraft:glass",
+    "e": "minecraft:smooth_stone_slab",
+    "f": "minecraft:water_bucket",
+    "g": "chemicraft:copper_ii_sulfate"
+  },
+  "result": {
+    "id": "chemicraft:electrolysis_machine",
+    "count": 1
+  }
+}

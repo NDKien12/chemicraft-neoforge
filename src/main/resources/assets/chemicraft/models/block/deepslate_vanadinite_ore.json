@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/deepslate_vanadinite_ore",
+    "up": "chemicraft:block/deepslate_vanadinite_ore",
+    "north": "chemicraft:block/deepslate_vanadinite_ore",
+    "east": "chemicraft:block/deepslate_vanadinite_ore",
+    "south": "chemicraft:block/deepslate_vanadinite_ore",
+    "west": "chemicraft:block/deepslate_vanadinite_ore",
+    "particle": "chemicraft:block/deepslate_vanadinite_ore"
+  }
+}

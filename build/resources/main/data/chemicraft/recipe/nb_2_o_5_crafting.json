@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:niobium_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:niobium_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:niobium_pentoxide",
+    "count": 2
+  }
+}

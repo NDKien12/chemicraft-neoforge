@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    " bb",
+    " bb"
+  ],
+  "key": {
+    "a": "chemicraft:uranium_ingot",
+    "b": "chemicraft:fluorine_bottle"
+  },
+  "result": {
+    "id": "chemicraft:uranium_hexafluoride",
+    "count": 1
+  }
+}

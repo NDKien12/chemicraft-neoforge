@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SamariumIngot",
+      "CUSTOM:CobaltIngot",
+      "CUSTOM:NickelIngot",
+      "CUSTOM:DysprosiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:NickelIngot",
+      "",
+      "CUSTOM:SamariumIngot",
+      "CUSTOM:CobaltIngot",
+      "",
+      "CUSTOM:SamariumIngot",
+      "CUSTOM:CobaltIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:NeodymiumMagnet",
+    "name": "samarium_cobalt_magnet_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "nuclear_reactor_1",
+        "1": "minecraft:anvil",
+        "2": "nuclear_reactor_2",
+        "3": "minecraft:blue_concrete",
+        "4": "minecraft:light_blue_stained_glass"
+      }
+    }
+  }
+}

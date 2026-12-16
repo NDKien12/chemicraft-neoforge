@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/light_sensor",
+  "textures": {
+    "all": "chemicraft:block/light_sensor",
+    "particle": "chemicraft:block/light_sensor",
+    "0": "chemicraft:block/light_sensor"
+  }
+}

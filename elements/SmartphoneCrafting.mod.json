@@ -1,0 +1,37 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:RAM",
+      "CUSTOM:CPU",
+      "CUSTOM:HDD",
+      "CUSTOM:Touchscreen",
+      "CUSTOM:LithiumIonBattery",
+      "CUSTOM:PolyvinylChloridePlastic"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:RAM",
+      "CUSTOM:Touchscreen",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:CPU",
+      "CUSTOM:LithiumIonBattery",
+      "",
+      "CUSTOM:HDD",
+      "CUSTOM:AluminumIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Smartphone",
+    "name": "smartphone_crafting",
+    "namespace": "mod"
+  }
+}

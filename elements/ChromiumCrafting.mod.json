@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SodiumChromate",
+      "CUSTOM:Carbon",
+      "CUSTOM:AluminumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:SodiumChromate",
+      "CUSTOM:Carbon",
+      "CUSTOM:Carbon",
+      "",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:AluminumIngot",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:ChromiumIngot",
+    "name": "chromium_crafting",
+    "namespace": "mod"
+  }
+}

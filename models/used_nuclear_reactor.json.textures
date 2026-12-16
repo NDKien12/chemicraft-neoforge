@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "used_nuclear_reactor",
+        "1": "minecraft:anvil",
+        "2": "minecraft:black_concrete",
+        "3": "minecraft:black_concrete",
+        "4": "minecraft:black_stained_glass"
+      }
+    }
+  }
+}

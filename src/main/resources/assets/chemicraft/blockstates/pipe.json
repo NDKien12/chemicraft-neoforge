@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "filled=false": {
+      "model": "chemicraft:block/pipe_0"
+    },
+    "filled=true": {
+      "model": "chemicraft:block/pipe_1"
+    }
+  }
+}

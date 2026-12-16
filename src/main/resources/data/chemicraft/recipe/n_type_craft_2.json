@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:germanium",
+    "b": "chemicraft:phosphorus"
+  },
+  "result": {
+    "id": "chemicraft:n_type_semiconductor",
+    "count": 32
+  }
+}

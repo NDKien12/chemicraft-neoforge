@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/cryolite_ore",
+    "up": "chemicraft:block/cryolite_ore",
+    "north": "chemicraft:block/cryolite_ore",
+    "east": "chemicraft:block/cryolite_ore",
+    "south": "chemicraft:block/cryolite_ore",
+    "west": "chemicraft:block/cryolite_ore",
+    "particle": "chemicraft:block/cryolite_ore"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ethylene",
+    "minecraft:potion",
+    "chemicraft:phosphoric_acid_catalyst"
+  ],
+  "result": {
+    "id": "chemicraft:ethanol",
+    "count": 2
+  }
+}

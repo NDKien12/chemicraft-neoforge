@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:calcium",
+    "chemicraft:carbonic_acid"
+  ],
+  "result": {
+    "id": "chemicraft:chalk",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": "chemicraft:polyvinyl_chloride_plastic",
+    "b": "minecraft:orange_dye"
+  },
+  "result": {
+    "id": "chemicraft:pipe",
+    "count": 1
+  }
+}

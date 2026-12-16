@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "chemicraft:orange_pla_block"
+  },
+  "result": {
+    "id": "chemicraft:orange_pla_bricks",
+    "count": 4
+  }
+}

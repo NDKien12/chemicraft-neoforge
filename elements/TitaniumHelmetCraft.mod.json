@@ -1,0 +1,24 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:Borax"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": "CUSTOM:TitaniumIngot",
+    "smithingInputAdditionStack": "CUSTOM:Borax",
+    "smithingInputTemplateStack": "Items.IRON_HELMET",
+    "smithingReturnStack": "CUSTOM:TitaniumArmor.helmet",
+    "name": "titanium_helmet_craft",
+    "namespace": "mod"
+  }
+}

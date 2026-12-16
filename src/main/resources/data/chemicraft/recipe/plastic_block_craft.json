@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "chemicraft:polyethylene_plastic"
+  },
+  "result": {
+    "id": "chemicraft:block_of_plastic",
+    "count": 1
+  }
+}

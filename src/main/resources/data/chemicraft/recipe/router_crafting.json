@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "a b",
+    "cdc",
+    "efg"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "minecraft:copper_nugget",
+    "c": "chemicraft:aluminum_ingot",
+    "d": "chemicraft:polyvinyl_chloride_plastic",
+    "e": "chemicraft:sensor_microchip",
+    "f": "chemicraft:transistor",
+    "g": "chemicraft:ram"
+  },
+  "result": {
+    "id": "chemicraft:router",
+    "count": 1
+  }
+}

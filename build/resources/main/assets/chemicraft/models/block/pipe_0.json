@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/pipe",
+  "textures": {
+    "all": "chemicraft:block/pipes",
+    "particle": "chemicraft:block/pipes",
+    "1": "chemicraft:block/pipes"
+  }
+}

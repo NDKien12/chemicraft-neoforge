@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ethyl_acetate",
+    "chemicraft:potash_lye"
+  ],
+  "result": {
+    "id": "chemicraft:ethanol",
+    "count": 1
+  }
+}

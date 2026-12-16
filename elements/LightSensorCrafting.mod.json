@@ -1,0 +1,39 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Transistor",
+      "CUSTOM:Resistor",
+      "CUSTOM:Diode",
+      "Items.REDSTONE",
+      "Blocks.STONE_SLAB#0",
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:CadmiumIngot",
+      "CUSTOM:TelluriumPowder",
+      "CUSTOM:AtomicBattery"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SiliconIngot",
+      "CUSTOM:AtomicBattery",
+      "Items.REDSTONE",
+      "CUSTOM:Transistor",
+      "CUSTOM:Resistor",
+      "CUSTOM:Diode",
+      "CUSTOM:CadmiumIngot",
+      "Blocks.STONE_SLAB#0",
+      "CUSTOM:TelluriumPowder"
+    ],
+    "recipeReturnStack": "CUSTOM:LightSensor",
+    "name": "light_sensor_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/tin_can_contain",
+  "textures": {
+    "all": "chemicraft:block/tin_can",
+    "particle": "chemicraft:block/tin_can",
+    "0": "chemicraft:block/tin_can",
+    "1": "chemicraft:block/boron_block"
+  }
+}

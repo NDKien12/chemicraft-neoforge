@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:soda_lye",
+    "minecraft:porkchop",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:soap_bar",
+    "count": 2
+  }
+}

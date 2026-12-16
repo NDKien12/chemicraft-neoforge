@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:RubidiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot",
+      "CUSTOM:RubidiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfRubidium",
+    "name": "rubidium_block_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:RadiumScrap",
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:ZincIngot",
+      "CUSTOM:SulfurPowder"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:SulfurPowder",
+      "",
+      "CUSTOM:RadiumScrap",
+      "CUSTOM:BorosilicateGlass",
+      "CUSTOM:RadiumScrap",
+      "",
+      "CUSTOM:ZincIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:RadiumGlass",
+    "name": "radium_glass_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,3054 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-09-12 07:45:27 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-09-12 07:45:28 +0700",
+      "minecraft:river": "2026-09-12 15:57:28 +0700",
+      "minecraft:dripstone_caves": "2026-09-12 07:45:52 +0700"
+    },
+    "done": false
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_spear": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2026-09-12 07:50:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall": {
+    "criteria": {
+      "has_sandstone": "2026-09-12 07:50:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-09-12 07:51:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/arsenic_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 09:43:42 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/thallium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 09:43:59 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-09-12 09:52:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-09-12 09:52:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-09-12 09:52:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-09-12 09:52:17 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lead_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 10:30:37 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/atomic_clock_crafting": {
+    "criteria": {
+      "has_ingredient_8": "2026-09-12 10:32:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hdd_crafting": {
+    "criteria": {
+      "has_ingredient_6": "2026-09-12 10:32:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-09-12 11:19:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template": {
+    "criteria": {
+      "has_dune_armor_trim_smithing_template": "2026-09-12 11:19:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/silence_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-09-12 11:19:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/silence_armor_trim_smithing_template": {
+    "criteria": {
+      "has_silence_armor_trim_smithing_template": "2026-09-12 11:19:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_axe": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_pickaxe": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_shovel": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/golden_apple": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_boots": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_helmet": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_chestplate": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_spear": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/light_weighted_pressure_plate": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_sword": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gold_block": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/golden_hoe": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/golden_leggings": {
+    "criteria": {
+      "has_gold_ingot": "2026-09-12 11:20:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trim_with_all_exclusive_armor_patterns": {
+    "criteria": {
+      "armor_trimmed_minecraft:silence_armor_trim_smithing_template_smithing_trim": "2026-09-12 11:20:13 +0700"
+    },
+    "done": false
+  },
+  "minecraft:adventure/trim_with_any_armor_pattern": {
+    "criteria": {
+      "armor_trimmed_minecraft:silence_armor_trim_smithing_template_smithing_trim": "2026-09-12 11:20:13 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2026-09-12 11:21:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/borosilicate_glass_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glass_pane": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glass_bottle": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_stained_glass": {
+    "criteria": {
+      "has_glass": "2026-09-12 11:22:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:camel_husk": "2026-09-22 21:23:38 +0700",
+      "minecraft:parched": "2026-11-13 18:54:14 +0700",
+      "minecraft:spider": "2026-09-12 11:22:59 +0700",
+      "minecraft:zombie": "2026-09-12 11:23:47 +0700",
+      "minecraft:creeper": "2026-09-12 11:22:53 +0700",
+      "minecraft:husk": "2026-09-22 21:23:43 +0700"
+    },
+    "done": false
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-09-12 11:22:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:creeper": "2026-09-12 11:22:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-09-12 11:22:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-09-12 11:22:54 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/fermented_spider_eye": {
+    "criteria": {
+      "has_spider_eye": "2026-09-12 11:22:59 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cinnabar_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/crt_screen_crafting": {
+    "criteria": {
+      "has_ingredient_6": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/smelt_sulfur_for_so_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nuclear_reactor_craft": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lead_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rheniite_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/sulfur_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/monazite_sulfate_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-12 15:06:03 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/reeoh_3_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lutetium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lanthanum_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/holmium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ytterbium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/electromagnet_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-09-12 15:06:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/neodymium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:17 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/neodymium_magnet_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-12 15:06:17 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/fluorescent_lamp_crafting_2": {
+    "criteria": {
+      "has_ingredient_5": "2026-09-12 15:06:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/terbium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gadolinum_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cerium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/thulium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/praseodymium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/erbium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:44 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/samarium_cobalt_magnet_craft": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-12 15:06:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/dysprosium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:06:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/bismuth_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:46:27 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/bismuth_crystal_blasting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:46:27 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/bismuth_crystal_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:46:27 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/touchscreen_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-12 15:57:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/blue_led_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-12 15:57:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/green_led_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-12 15:57:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/red_led_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-12 15:57:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/blue_led_crafting_2": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-12 15:57:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/uranium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:57:13 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/light_sensor_crafting": {
+    "criteria": {
+      "has_ingredient_7": "2026-09-12 15:57:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tellurium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 15:57:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/caesium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/barium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:05 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hafnium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tantalum_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rhenium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:50 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/osmium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:54 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/iridium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:02:58 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/platinum_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:04:05 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_gold_block": {
+    "criteria": {
+      "has_gold_block": "2026-09-12 16:04:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rubidium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:05:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/yttrium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:05:26 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/zirconium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:05:45 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/niobium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:05:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/molybdenum_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:05:53 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ruthenium_statue_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:09 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ruthenium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:09 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rhodium_statue_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:20 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rhodium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:20 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/palladium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/palladium_statue_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/silver_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:26 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cadmium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:06:41 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tin_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:07:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/indium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:10:09 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/antimony_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:10:33 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tellurium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:10:36 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/iodine_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:10:54 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/potassium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:12 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/calcium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:15 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/scandium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:19 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/titanium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/vanadium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:29 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/chromium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:34 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/manganese_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:12:51 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-09-12 16:12:55 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-09-12 16:12:55 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cobalt_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:13:05 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nickel_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:13:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_grate": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/waxed_copper_bulb": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_waxed_copper_block": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_slab_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_chiseled_copper_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_cut_copper_stairs_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_copper_grate_from_waxed_copper_block_stonecutting": {
+    "criteria": {
+      "has_waxed_copper_block": "2026-09-12 16:13:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/zinc_item_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:13:20 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gallium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/germanium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-12 16:13:38 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/selenium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:00:22 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/sodium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:00:59 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/magnessium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:01:03 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/silicon_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:01:17 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/phosphorus_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:01:21 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/sulfur_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:01:24 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lithium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:02:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/beryllium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:02:11 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/boron_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:02:16 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/carbon_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 08:02:19 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/samarium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 11:45:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/fluorescent_lamp_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 11:45:54 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/europium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 11:45:54 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/yttrium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 11:47:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-09-13 11:47:45 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/thorium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 15:33:05 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/weather_sensor_crafting": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/transistor_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_torch": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/clock": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/qled_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/electrolysis_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/note_block": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/target": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cyclotron_crafting": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/compass": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cpu_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/diode_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/resistor_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/atomic_battery_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/sensor_microchip_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/router_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dropper": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_block": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ram_crafting": {
+    "criteria": {
+      "has_ingredient_5": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/modem_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/atomic_battery_crafting_2": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/atomic_battery_crafting_3": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/piston": {
+    "criteria": {
+      "has_redstone": "2026-09-13 15:33:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/white_led_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-13 15:33:30 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/andesite_wall": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/andesite_slab": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_stairs_from_andesite_stonecutting": {
+    "criteria": {
+      "has_andesite": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-09-13 15:46:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nuclear_bomb_crafting": {
+    "criteria": {
+      "has_ingredient_4": "2026-09-13 17:02:20 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wheat": {
+    "criteria": {
+      "has_hay_block": "2026-09-13 17:02:26 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/plutonium_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 17:20:28 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:06:58 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/strong_missile_crafting_5": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:02 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/strong_missile_crafting_4": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:02 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/strong_missile_crafting_6": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:02 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/mild_missile_crafting_4": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/mild_missile_crafting_5": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/mild_missile_crafting_6": {
+    "criteria": {
+      "has_ingredient_3": "2026-09-14 20:07:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ethylene_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:07:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/smartphone_crafting": {
+    "criteria": {
+      "has_ingredient_6": "2026-09-14 20:54:26 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/smoke_detector_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:26 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:alkali_earth": {
+    "criteria": {
+      "alkali_earth_11": "2026-09-14 20:55:12 +0700",
+      "alkali_earth_3": "2026-11-06 17:28:43 +0700",
+      "alkali_earth_9": "2026-09-14 20:54:46 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:recipes/barium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:46 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/baryte_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-14 20:54:46 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/iodine_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/arsenic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nai_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:dangerous_substances": {
+    "criteria": {
+      "dangerous_substances_3": "2026-11-06 17:28:39 +0700",
+      "dangerous_substances_9": "2026-09-15 12:26:12 +0700",
+      "dangerous_substances_7": "2026-09-14 20:54:47 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:recipes/nai_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-14 20:54:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/plutonium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:47 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/xenon_light_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-14 20:54:49 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/anesthesia_bomb_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:49 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:nonchalantly": {
+    "criteria": {
+      "nonchalantly_5": "2026-11-04 16:26:03 +0700",
+      "nonchalantly_7": "2026-09-14 20:55:12 +0700",
+      "nonchalantly_1": "2026-09-15 12:26:07 +0700",
+      "nonchalantly_9": "2026-09-14 20:54:49 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:recipes/gallium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:49 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/indium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:50 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ruthenium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/selenium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:57 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/silver_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:57 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/antimony_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:54:58 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/germanium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:03 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/n_type_craft_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:03 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/p_type_craft_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:03 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/palladium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:10 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/krypton_light_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-14 20:55:12 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/niobium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:13 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nb_2_o_5_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:13 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/thorium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-14 20:55:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/bismuth_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-15 12:25:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ammonia_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-15 12:25:29 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/helium_light_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-15 12:26:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/radium_glass_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-09-20 20:01:30 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/antimony_crafting_5": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_leggings": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_chestplate": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bucket": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_helmet": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/minecart": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_hoe": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/smelt_iron": {
+    "criteria": {
+      "iron": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/shears": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/iron_block": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smithing_table": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lodestone": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_sword": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_pickaxe": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/shield": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/hopper": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/iron_bars": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_boots": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/lantern": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/steel_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:acquire_more_hardware": {
+    "criteria": {
+      "acquire_more_hardware_15": "2026-11-08 16:13:35 +0700",
+      "acquire_more_hardware_35": "2026-11-08 16:13:35 +0700",
+      "acquire_more_hardware_25": "2026-09-21 19:00:25 +0700",
+      "acquire_more_hardware_9": "2026-11-04 15:11:07 +0700",
+      "acquire_more_hardware_7": "2026-11-06 17:28:43 +0700",
+      "acquire_more_hardware_113": "2026-11-08 16:13:35 +0700",
+      "acquire_more_hardware_41": "2026-11-08 16:13:35 +0700",
+      "acquire_more_hardware_33": "2026-11-08 16:13:35 +0700"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/iron_chain": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_shovel": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_trapdoor": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/iron_axe": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crossbow": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/iron_spear": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rust_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/iron_door": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/heavy_weighted_pressure_plate": {
+    "criteria": {
+      "has_iron_ingot": "2026-09-21 19:00:25 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/aquamarine_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:06:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/apatite_item_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:06:49 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/radon_light_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:11:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone": {
+    "criteria": {
+      "has_redstone_block": "2026-09-22 21:16:11 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cyan_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/light_blue_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pink_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gray_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/red_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/magenta_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/light_gray_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/orange_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/green_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/purple_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/blue_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lime_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/black_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/yellow_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/white_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/brown_plastic_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:19:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/alumina_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-09-22 21:27:11 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/alumina_craft_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-09-22 21:27:11 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sulfur_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_sulfur": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_sulfur_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_sulfur_slab_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_sulfur_stairs_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/potent_sulfur": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_brick_slab_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_brick_stairs_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_bricks_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_slab": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_slab_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_stairs": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sulfur_stairs_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_sulfur_wall_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sulfur_brick_wall_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sulfur_wall": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sulfur_wall_from_sulfur_stonecutting": {
+    "criteria": {
+      "has_sulfur": "2026-10-28 15:12:50 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/na_2_cr_4_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:18 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/manganese_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:37 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/manganese_crafting_3": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:37 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nickel_block_blast": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:40 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nickel_block_smelt": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:40 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nickel_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:40 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/nickel_crafting_3": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:13:40 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tantalum_pentoxide_blasting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:15:12 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tantalum_pentoxide_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:15:12 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/u_235_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:19:22 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/u_235_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:19:22 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/u_238_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-10-28 15:19:22 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/u_238_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-10-28 15:19:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal_from_blasting_coal_ore": {
+    "criteria": {
+      "has_coal_ore": "2026-10-31 15:52:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal_from_smelting_coal_ore": {
+    "criteria": {
+      "has_coal_ore": "2026-10-31 15:52:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/alumina_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cuo_crafting_3": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/h_2_so_4_crafting_2": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hno_3_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/no_2_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tantalum_pentoxide_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/zro_2_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:00 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/aluminum_door_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/aluminum_foil_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/argon_light_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/chromium_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gas_bomb_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gas_bomb_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_crafting_4": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_launcher_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/neon_light_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/niobium_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tantalum_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/uem_crafting_3": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-04 15:11:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/acetic_acid_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/acetic_acid_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/e_ace_base": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:21 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/e_ace_base_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:21 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ethyl_acetate_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-11-05 15:44:32 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/na_2_co_3_crafting_2": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-05 15:44:42 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/salt_crafting_3": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-05 15:44:42 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/salt_crafting_4": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-05 15:44:42 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/gasoline_crafting": {
+    "criteria": {
+      "has_ingredient_3": "2026-11-05 21:30:44 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hcl_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-06 17:28:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hf_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-06 17:28:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tungsten_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-06 17:28:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/kcl_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/magnessium_chloride_craft": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/orange_torch_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/purple_torch_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/red_torch_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/salt_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ticl_4_crafting": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/yellow_torch_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:39 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/magnessium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/magnessium_chloride_craft_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_crafting_3": {
+    "criteria": {
+      "has_ingredient_3": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_crafting_6": {
+    "criteria": {
+      "has_ingredient_2": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/titanium_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/yttrium_obtain_2": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-06 17:28:43 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal_from_blasting_deepslate_coal_ore": {
+    "criteria": {
+      "has_deepslate_coal_ore": "2026-11-08 16:08:33 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal_from_smelting_deepslate_coal_ore": {
+    "criteria": {
+      "has_deepslate_coal_ore": "2026-11-08 16:08:33 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/acetylene_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:09:24 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hcn_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-11-08 16:09:24 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/missile_crafting_5": {
+    "criteria": {
+      "has_ingredient_3": "2026-11-08 16:09:24 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:kaboom": {
+    "criteria": {
+      "kaboom_7": "2026-11-08 16:13:35 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:recipes/as_crafting": {
+    "criteria": {
+      "has_ingredient_7": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/blue_torch_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diamond_block": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lapis_block": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/carbon_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/carbon_smelting_3": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_boots": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_chestplate": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_helmet": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_leggings": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_spear": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/diamond_sword": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/jukebox": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/green_torch_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_blasting": {
+    "criteria": {
+      "has_iron_pickaxe": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_nugget_from_smelting": {
+    "criteria": {
+      "has_iron_pickaxe": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/rubidium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/scandium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_axe": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_hoe": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_pickaxe": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/diamond_shovel": {
+    "criteria": {
+      "has_diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/name_tag": {
+    "criteria": {
+      "has_name_tag": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/zirconium_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/zro_2_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/iron_tools": {
+    "criteria": {
+      "iron_pickaxe": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_diamond": {
+    "criteria": {
+      "diamond": "2026-11-08 16:13:35 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:metal_larpers": {
+    "criteria": {
+      "metal_larpers_5": "2026-11-11 15:13:49 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:recipes/pla_bricks_crafting_1": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_13": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_2": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_3": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_4": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_5": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_6": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_7": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_8": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_9": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:07 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_10": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_11": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_12": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_14": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_15": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/pla_bricks_crafting_16": {
+    "criteria": {
+      "has_ingredient_5": "2026-11-11 15:16:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-11-13 18:47:48 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_brick_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_brick_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_1": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_3": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_4": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_5": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_6": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_7": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_crafting_8": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_slab_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_stairs_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbb_wall_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:06 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbbb_slab_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbbb_stairs_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/cbbb_wall_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:14 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/chiseled_cbb_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-15 08:23:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-11-17 20:01:33 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/h_3_po_4_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-11-17 20:01:33 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 20:01:34 +0700"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

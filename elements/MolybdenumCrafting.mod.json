@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:Molybdenite"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Molybdenite",
+      "CUSTOM:SodiumIngot",
+      "",
+      "",
+      "CUSTOM:SodiumIngot",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Molybdenum",
+    "name": "molybdenum_crafting",
+    "namespace": "mod"
+  }
+}

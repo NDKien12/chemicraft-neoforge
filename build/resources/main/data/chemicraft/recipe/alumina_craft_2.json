@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:bauxite",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye",
+    "chemicraft:potash_lye"
+  ],
+  "result": {
+    "id": "chemicraft:alumina",
+    "count": 8
+  }
+}

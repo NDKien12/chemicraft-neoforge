@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/pentlandite",
+    "up": "chemicraft:block/pentlandite",
+    "north": "chemicraft:block/pentlandite",
+    "east": "chemicraft:block/pentlandite",
+    "south": "chemicraft:block/pentlandite",
+    "west": "chemicraft:block/pentlandite",
+    "particle": "chemicraft:block/pentlandite"
+  }
+}

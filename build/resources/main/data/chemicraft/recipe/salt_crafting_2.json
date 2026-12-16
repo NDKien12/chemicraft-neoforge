@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_ingot",
+    "chemicraft:hydrochloric_acid"
+  ],
+  "result": {
+    "id": "chemicraft:table_salt",
+    "count": 1
+  }
+}

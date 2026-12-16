@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "chemicraft:block_of_iridium"
+  },
+  "result": {
+    "id": "chemicraft:iridium_ingot",
+    "count": 9
+  }
+}

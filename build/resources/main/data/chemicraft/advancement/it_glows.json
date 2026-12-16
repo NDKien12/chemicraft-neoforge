@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "chemicraft:radium_glass"
+    },
+    "title": {
+      "translate": "advancements.it_glows.title"
+    },
+    "description": {
+      "translate": "advancements.it_glows.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "it_glows_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:radium_glass",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "chemicraft:maria_salomea_sklodowska_curie"
+}

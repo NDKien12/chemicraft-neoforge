@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:TitaniumTetrachloride",
+      "CUSTOM:SodiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:TitaniumTetrachloride",
+      "CUSTOM:SodiumIngot",
+      "",
+      "",
+      "CUSTOM:SodiumIngot",
+      "",
+      "CUSTOM:SodiumIngot",
+      "CUSTOM:SodiumIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:TitaniumIngot",
+    "name": "titanium_crafting_2",
+    "namespace": "mod"
+  }
+}

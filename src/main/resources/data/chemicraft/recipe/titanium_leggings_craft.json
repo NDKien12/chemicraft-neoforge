@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:iron_leggings",
+  "base": "chemicraft:titanium_ingot",
+  "addition": "chemicraft:borax",
+  "result": {
+    "id": "chemicraft:titanium_armor_leggings"
+  }
+}

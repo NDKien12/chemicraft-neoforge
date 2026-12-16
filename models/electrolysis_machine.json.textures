@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:black_concrete_powder",
+        "2": "minecraft:stone",
+        "3": "minecraft:glass",
+        "4": "minecraft:blue_stained_glass",
+        "5": "lithium_ion_battery",
+        "6": "minecraft:redstone_block"
+      }
+    }
+  }
+}

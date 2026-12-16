@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": "chemicraft:lithium_ingot",
+    "b": "minecraft:redstone",
+    "c": "chemicraft:aluminum_foil",
+    "d": "chemicraft:nickel_ingot",
+    "e": "chemicraft:copper_foil",
+    "f": "chemicraft:carbon"
+  },
+  "result": {
+    "id": "chemicraft:lithium_ion_battery",
+    "count": 6
+  }
+}

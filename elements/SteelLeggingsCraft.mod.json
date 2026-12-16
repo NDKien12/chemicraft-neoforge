@@ -1,0 +1,24 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:Borax"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": "CUSTOM:SteelIngot",
+    "smithingInputAdditionStack": "CUSTOM:Borax",
+    "smithingInputTemplateStack": "Items.IRON_LEGGINGS",
+    "smithingReturnStack": "CUSTOM:SteelArmor.legs",
+    "name": "steel_leggings_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "chemicraft:terbium_ingot",
+    "minecraft:glass_pane",
+    "chemicraft:phosphorus_pentoxide",
+    "chemicraft:tungsten_ingot",
+    "chemicraft:mercury_bottle",
+    "chemicraft:aluminum_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:fluorescent_lamp",
+    "count": 4
+  }
+}

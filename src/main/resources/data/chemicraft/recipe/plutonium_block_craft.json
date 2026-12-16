@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:plutonium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:block_of_plutonium",
+    "count": 1
+  }
+}

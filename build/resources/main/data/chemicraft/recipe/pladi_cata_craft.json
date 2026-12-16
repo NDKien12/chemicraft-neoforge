@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "chemicraft:palladium_ingot",
+    "b": "chemicraft:borosilicate_glass"
+  },
+  "result": {
+    "id": "chemicraft:iron_catalyst",
+    "count": 1
+  }
+}

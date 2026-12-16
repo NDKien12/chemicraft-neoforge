@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:chlorine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:hydrochloric_acid",
+    "count": 2
+  }
+}

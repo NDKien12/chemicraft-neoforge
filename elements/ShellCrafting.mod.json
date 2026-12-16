@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SuperGunpowder",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:SteelIngot",
+      "",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:SuperGunpowder",
+      "CUSTOM:TitaniumIngot",
+      "",
+      "CUSTOM:SteelIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Shell",
+    "name": "shell_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.AMETHYST_SHARD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "Items.AMETHYST_SHARD",
+    "smeltingReturnStack": "CUSTOM:SiliconIngot",
+    "name": "smelt_amethyst_for_silicon",
+    "namespace": "mod"
+  }
+}

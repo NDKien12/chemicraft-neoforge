@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "chemicraft:block_of_rhodium",
+  "result": {
+    "id": "chemicraft:rhodium_statue",
+    "count": 1
+  }
+}

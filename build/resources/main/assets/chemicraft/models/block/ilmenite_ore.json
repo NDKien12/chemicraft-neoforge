@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/ilmenite_ore",
+    "up": "chemicraft:block/ilmenite_ore",
+    "north": "chemicraft:block/ilmenite_ore",
+    "east": "chemicraft:block/ilmenite_ore",
+    "south": "chemicraft:block/ilmenite_ore",
+    "west": "chemicraft:block/ilmenite_ore",
+    "particle": "chemicraft:block/ilmenite_ore"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/spodumene_ore",
+    "up": "chemicraft:block/spodumene_ore",
+    "north": "chemicraft:block/spodumene_ore",
+    "east": "chemicraft:block/spodumene_ore",
+    "south": "chemicraft:block/spodumene_ore",
+    "west": "chemicraft:block/spodumene_ore",
+    "particle": "chemicraft:block/spodumene_ore"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WashingSoda",
+      "Blocks.GLASS",
+      "CUSTOM:BoronTrioxide",
+      "CUSTOM:Alumina"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BoronTrioxide",
+      "CUSTOM:BoronTrioxide",
+      "CUSTOM:BoronTrioxide",
+      "CUSTOM:WashingSoda",
+      "Blocks.GLASS",
+      "CUSTOM:WashingSoda",
+      "CUSTOM:Alumina",
+      "CUSTOM:Alumina",
+      "CUSTOM:Alumina"
+    ],
+    "recipeReturnStack": "CUSTOM:BorosilicateGlass",
+    "name": "borosilicate_glass_crafting",
+    "namespace": "mod"
+  }
+}

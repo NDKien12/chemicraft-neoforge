@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ab",
+    "cd",
+    "ef"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:polyvinyl_chloride_plastic",
+    "c": "chemicraft:ram",
+    "d": "chemicraft:aluminum_ingot",
+    "e": "chemicraft:sensor_microchip",
+    "f": "chemicraft:transistor"
+  },
+  "result": {
+    "id": "chemicraft:modem",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "torch": "green_torch"
+      }
+    }
+  }
+}

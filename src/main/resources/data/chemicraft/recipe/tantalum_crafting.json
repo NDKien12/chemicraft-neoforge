@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:tantalum_pentoxide",
+    "chemicraft:rust",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:tantalum_pentoxide",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:tantalum_pentoxide",
+    "chemicraft:aluminum_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:tantalum_ingot",
+    "count": 6
+  }
+}

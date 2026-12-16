@@ -1,0 +1,36 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Items.IRON_INGOT",
+      "CUSTOM:NeodymiumIngot",
+      "CUSTOM:BoronPowder",
+      "CUSTOM:NickelIngot",
+      "CUSTOM:PraseodymiumIngot",
+      "CUSTOM:DysprosiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BoronPowder",
+      "CUSTOM:NickelIngot",
+      "",
+      "Items.IRON_INGOT",
+      "CUSTOM:NeodymiumIngot",
+      "",
+      "CUSTOM:DysprosiumIngot",
+      "CUSTOM:PraseodymiumIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:NeodymiumMagnet",
+    "name": "neodymium_magnet_craft",
+    "namespace": "mod"
+  }
+}

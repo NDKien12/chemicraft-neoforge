@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:BlockOfSteel",
+      "CUSTOM:ChromiumIngot",
+      "CUSTOM:Molybdenum",
+      "CUSTOM:NickelIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:ChromiumIngot",
+      "CUSTOM:ChromiumIngot",
+      "CUSTOM:Molybdenum",
+      "CUSTOM:NickelIngot",
+      "CUSTOM:BlockOfSteel",
+      "CUSTOM:Molybdenum",
+      "CUSTOM:NickelIngot",
+      "CUSTOM:ChromiumIngot",
+      "CUSTOM:ChromiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfStainlessSteel",
+    "name": "stainless_steal_block_craft",
+    "namespace": "mod"
+  }
+}

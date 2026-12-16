@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:zirconium_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:zirconium_dioxide",
+    "count": 1
+  }
+}

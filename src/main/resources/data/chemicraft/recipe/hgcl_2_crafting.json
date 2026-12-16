@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:mercury_bottle",
+    "chemicraft:chlorine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:mercury_chloride",
+    "count": 2
+  }
+}

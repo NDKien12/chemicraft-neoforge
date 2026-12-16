@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "adc",
+    "aec"
+  ],
+  "key": {
+    "a": "chemicraft:p_type_semiconductor",
+    "b": "minecraft:quartz",
+    "c": "chemicraft:n_type_semiconductor",
+    "d": "minecraft:redstone",
+    "e": "chemicraft:aluminum_ingot"
+  },
+  "result": {
+    "id": "chemicraft:transistor",
+    "count": 3
+  }
+}

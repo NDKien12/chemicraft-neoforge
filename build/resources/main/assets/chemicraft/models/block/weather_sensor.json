@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/weather_sensor",
+  "textures": {
+    "all": "chemicraft:block/weather_sensor",
+    "particle": "chemicraft:block/weather_sensor",
+    "0": "chemicraft:block/weather_sensor"
+  }
+}

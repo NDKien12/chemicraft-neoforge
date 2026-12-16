@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/niobium_block",
+    "up": "chemicraft:block/niobium_block",
+    "north": "chemicraft:block/niobium_block",
+    "east": "chemicraft:block/niobium_block",
+    "south": "chemicraft:block/niobium_block",
+    "west": "chemicraft:block/niobium_block",
+    "particle": "chemicraft:block/niobium_block"
+  }
+}

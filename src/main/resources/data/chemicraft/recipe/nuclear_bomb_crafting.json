@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cde",
+    "aba"
+  ],
+  "key": {
+    "a": "chemicraft:steel_ingot",
+    "b": "chemicraft:aluminum_ingot",
+    "c": "chemicraft:polonium_scrap",
+    "d": "chemicraft:plutonium_ingot",
+    "e": "minecraft:redstone"
+  },
+  "result": {
+    "id": "chemicraft:nuclear_bomb",
+    "count": 1
+  }
+}

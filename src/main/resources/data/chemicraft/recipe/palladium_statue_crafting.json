@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "chemicraft:block_of_palladium",
+  "result": {
+    "id": "chemicraft:palladium_statue",
+    "count": 1
+  }
+}

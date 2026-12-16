@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/gallium_block",
+    "up": "chemicraft:block/gallium_block",
+    "north": "chemicraft:block/gallium_block",
+    "east": "chemicraft:block/gallium_block",
+    "south": "chemicraft:block/gallium_block",
+    "west": "chemicraft:block/gallium_block",
+    "particle": "chemicraft:block/gallium_block"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/aquamarine_ore",
+    "up": "chemicraft:block/aquamarine_ore",
+    "north": "chemicraft:block/aquamarine_ore",
+    "east": "chemicraft:block/aquamarine_ore",
+    "south": "chemicraft:block/aquamarine_ore",
+    "west": "chemicraft:block/aquamarine_ore",
+    "particle": "chemicraft:block/aquamarine_ore"
+  }
+}

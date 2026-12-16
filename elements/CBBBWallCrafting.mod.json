@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CobaltBlueBrick"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:CobaltBlueBrick",
+      "CUSTOM:CobaltBlueBrick",
+      "CUSTOM:CobaltBlueBrick",
+      "CUSTOM:CobaltBlueBrick",
+      "CUSTOM:CobaltBlueBrick",
+      "CUSTOM:CobaltBlueBrick"
+    ],
+    "recipeReturnStack": "CUSTOM:CobaltBlueBrickWall",
+    "name": "cbbb_wall_crafting",
+    "namespace": "mod"
+  }
+}

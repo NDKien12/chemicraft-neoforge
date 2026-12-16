@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sulfur_powder",
+    "minecraft:potion",
+    "chemicraft:sulfur_powder",
+    "minecraft:potion",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:sulfuric_acid",
+    "count": 2
+  }
+}

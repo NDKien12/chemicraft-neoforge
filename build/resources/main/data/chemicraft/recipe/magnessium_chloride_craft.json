@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:magnesium_ingot",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:chlorine_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:magnessium_chloride",
+    "count": 4
+  }
+}

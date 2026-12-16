@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "chemicraft:blocks/aluminum_door",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "chemicraft:aluminum_door",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "chemicraft:aluminum_door",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

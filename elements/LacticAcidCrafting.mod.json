@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:HydrogenCyanide",
+      "CUSTOM:Acetaldehyde",
+      "CUSTOM:HydrochloricAcid"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:HydrogenCyanide",
+      "CUSTOM:Acetaldehyde",
+      "CUSTOM:HydrochloricAcid",
+      "Items.POTIONITEM",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:LacticAcid",
+    "name": "lactic_acid_crafting",
+    "namespace": "mod"
+  }
+}

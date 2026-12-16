@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aca",
+    "ded"
+  ],
+  "key": {
+    "a": "chemicraft:steel_ingot",
+    "b": "minecraft:redstone",
+    "c": "chemicraft:lithium_ion_battery",
+    "d": "chemicraft:aluminum_ingot",
+    "e": "chemicraft:polyvinyl_chloride_plastic"
+  },
+  "result": {
+    "id": "chemicraft:electric_tower",
+    "count": 1
+  }
+}

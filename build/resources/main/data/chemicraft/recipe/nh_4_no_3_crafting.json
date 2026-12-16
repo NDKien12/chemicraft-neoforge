@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:nitric_acid",
+    "chemicraft:ammonia_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:ammonium_nitrate",
+    "count": 2
+  }
+}

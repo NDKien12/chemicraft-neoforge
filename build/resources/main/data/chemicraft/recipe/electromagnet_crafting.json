@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aca",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:silver_ingot",
+    "c": "chemicraft:holmium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:electromagnet",
+    "count": 1
+  }
+}

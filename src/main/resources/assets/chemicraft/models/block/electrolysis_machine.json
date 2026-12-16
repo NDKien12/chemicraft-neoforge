@@ -1,0 +1,13 @@
+{
+  "parent": "chemicraft:custom/electrolysis_machine",
+  "textures": {
+    "all": "minecraft:block/smooth_stone",
+    "particle": "minecraft:block/smooth_stone",
+    "0": "minecraft:block/black_concrete_powder",
+    "2": "minecraft:block/stone",
+    "3": "minecraft:block/glass",
+    "4": "minecraft:block/blue_stained_glass",
+    "5": "chemicraft:block/lithium_ion_battery",
+    "6": "minecraft:block/redstone_block"
+  }
+}

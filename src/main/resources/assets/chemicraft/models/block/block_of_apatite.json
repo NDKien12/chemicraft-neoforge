@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/apatite_block",
+    "up": "chemicraft:block/apatite_block",
+    "north": "chemicraft:block/apatite_block",
+    "east": "chemicraft:block/apatite_block",
+    "south": "chemicraft:block/apatite_block",
+    "west": "chemicraft:block/apatite_block",
+    "particle": "chemicraft:block/apatite_block"
+  }
+}

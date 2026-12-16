@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/yellow_torch_wall",
+  "textures": {
+    "all": "chemicraft:block/yellow_torch",
+    "particle": "chemicraft:block/yellow_torch",
+    "torch": "chemicraft:block/yellow_torch"
+  }
+}

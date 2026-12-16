@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:washing_soda",
+    "chemicraft:carbon_dioxide",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:baking_soda",
+    "count": 3
+  }
+}

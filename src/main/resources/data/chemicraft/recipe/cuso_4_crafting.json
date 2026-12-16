@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:copper_oxide",
+    "chemicraft:sulfuric_acid"
+  ],
+  "result": {
+    "id": "chemicraft:copper_ii_sulfate",
+    "count": 2
+  }
+}

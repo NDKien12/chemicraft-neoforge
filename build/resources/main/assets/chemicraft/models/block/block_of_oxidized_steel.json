@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/oxidized_steel_block",
+    "up": "chemicraft:block/oxidized_steel_block",
+    "north": "chemicraft:block/oxidized_steel_block",
+    "east": "chemicraft:block/oxidized_steel_block",
+    "south": "chemicraft:block/oxidized_steel_block",
+    "west": "chemicraft:block/oxidized_steel_block",
+    "particle": "chemicraft:block/oxidized_steel_block"
+  }
+}

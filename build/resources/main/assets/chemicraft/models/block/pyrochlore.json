@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/pyrochlore",
+    "up": "chemicraft:block/pyrochlore",
+    "north": "chemicraft:block/pyrochlore",
+    "east": "chemicraft:block/pyrochlore",
+    "south": "chemicraft:block/pyrochlore",
+    "west": "chemicraft:block/pyrochlore",
+    "particle": "chemicraft:block/pyrochlore"
+  }
+}

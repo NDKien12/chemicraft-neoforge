@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:YellowCake",
+      "CUSTOM:HydrofluoricAcid"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:YellowCake",
+      "CUSTOM:HydrofluoricAcid",
+      "CUSTOM:HydrofluoricAcid",
+      "",
+      "CUSTOM:HydrofluoricAcid",
+      "CUSTOM:HydrofluoricAcid",
+      "",
+      "CUSTOM:HydrofluoricAcid",
+      "CUSTOM:HydrofluoricAcid"
+    ],
+    "recipeReturnStack": "CUSTOM:UraniumHexafluoride",
+    "name": "uf_6_crafting_4",
+    "namespace": "mod"
+  }
+}

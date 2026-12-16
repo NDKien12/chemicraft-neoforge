@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "chemicraft:steel_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "chemicraft:steel_armor"
+      }
+    ]
+  }
+}

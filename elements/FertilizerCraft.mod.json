@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PotassiumChloride",
+      "CUSTOM:PhosphoricAcid",
+      "CUSTOM:AmmoniumNitrate"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:PotassiumChloride",
+      "CUSTOM:PhosphoricAcid",
+      "CUSTOM:AmmoniumNitrate",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Fertilizer",
+    "name": "fertilizer_craft",
+    "namespace": "mod"
+  }
+}

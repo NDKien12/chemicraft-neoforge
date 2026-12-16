@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "chemicraft:white_plastic",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/lithium_block",
+    "up": "chemicraft:block/lithium_block",
+    "north": "chemicraft:block/lithium_block",
+    "east": "chemicraft:block/lithium_block",
+    "south": "chemicraft:block/lithium_block",
+    "west": "chemicraft:block/lithium_block",
+    "particle": "chemicraft:block/lithium_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ram",
+    "chemicraft:touchscreen",
+    "chemicraft:polyvinyl_chloride_plastic",
+    "chemicraft:cpu",
+    "chemicraft:lithium_ion_battery",
+    "chemicraft:hdd",
+    "chemicraft:aluminum_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:smartphone",
+    "count": 1
+  }
+}

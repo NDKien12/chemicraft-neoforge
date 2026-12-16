@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:methane",
+    "chemicraft:ethane",
+    "chemicraft:propane",
+    "chemicraft:methane",
+    "chemicraft:ethane",
+    "chemicraft:propane",
+    "chemicraft:ethanol",
+    "chemicraft:ethanol",
+    "chemicraft:ethanol"
+  ],
+  "result": {
+    "id": "chemicraft:gasoline",
+    "count": 6
+  }
+}

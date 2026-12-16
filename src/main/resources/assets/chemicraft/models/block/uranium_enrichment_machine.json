@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/uranium_enrichment_machine",
+  "textures": {
+    "all": "minecraft:block/gray_concrete",
+    "particle": "minecraft:block/gray_concrete",
+    "2": "minecraft:block/light_gray_concrete",
+    "4": "minecraft:block/gray_concrete"
+  }
+}

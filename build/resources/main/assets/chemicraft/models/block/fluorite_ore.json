@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/fluorite_ore",
+    "up": "chemicraft:block/fluorite_ore",
+    "north": "chemicraft:block/fluorite_ore",
+    "east": "chemicraft:block/fluorite_ore",
+    "south": "chemicraft:block/fluorite_ore",
+    "west": "chemicraft:block/fluorite_ore",
+    "particle": "chemicraft:block/fluorite_ore"
+  }
+}

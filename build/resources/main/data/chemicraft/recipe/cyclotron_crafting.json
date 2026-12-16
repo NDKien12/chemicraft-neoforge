@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": "chemicraft:block_of_aluminum",
+    "b": "minecraft:redstone",
+    "c": "chemicraft:electromagnet",
+    "d": "chemicraft:block_of_stainless_steel"
+  },
+  "result": {
+    "id": "chemicraft:cyclotron",
+    "count": 1
+  }
+}

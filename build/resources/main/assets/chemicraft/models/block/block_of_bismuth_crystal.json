@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/bismuth_crystal",
+    "particle": "chemicraft:block/bismuth_crystal"
+  }
+}

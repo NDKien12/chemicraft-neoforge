@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/missile_launcher",
+  "textures": {
+    "all": "minecraft:block/anvil",
+    "particle": "minecraft:block/anvil",
+    "2": "minecraft:block/anvil"
+  }
+}

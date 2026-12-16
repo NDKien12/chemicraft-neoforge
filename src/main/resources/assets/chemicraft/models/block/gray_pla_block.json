@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "chemicraft:block/gray_pla",
+    "particle": "chemicraft:block/gray_pla"
+  }
+}

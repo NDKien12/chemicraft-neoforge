@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:sodium_ingot",
+    "b": "chemicraft:pentlandite"
+  },
+  "result": {
+    "id": "chemicraft:nickel_ingot",
+    "count": 9
+  }
+}

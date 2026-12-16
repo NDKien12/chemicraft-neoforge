@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/uranium_block",
+    "up": "chemicraft:block/uranium_block",
+    "north": "chemicraft:block/uranium_block",
+    "east": "chemicraft:block/uranium_block",
+    "south": "chemicraft:block/uranium_block",
+    "west": "chemicraft:block/uranium_block",
+    "particle": "chemicraft:block/uranium_block"
+  }
+}

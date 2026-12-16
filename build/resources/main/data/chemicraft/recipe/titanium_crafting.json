@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:titanium_tetrachloride",
+    "chemicraft:magnesium_ingot",
+    "chemicraft:magnesium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:titanium_ingot",
+    "count": 1
+  }
+}

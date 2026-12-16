@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "cd",
+    "cd"
+  ],
+  "key": {
+    "a": "chemicraft:dysprosium_ingot",
+    "b": "chemicraft:nickel_ingot",
+    "c": "chemicraft:samarium_ingot",
+    "d": "chemicraft:cobalt_ingot"
+  },
+  "result": {
+    "id": "chemicraft:neodymium_magnet",
+    "count": 8
+  }
+}

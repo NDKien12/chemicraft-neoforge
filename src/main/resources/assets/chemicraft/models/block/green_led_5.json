@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/green_led",
+    "up": "chemicraft:block/green_led",
+    "north": "chemicraft:block/green_led",
+    "east": "chemicraft:block/green_led",
+    "south": "chemicraft:block/green_led",
+    "west": "chemicraft:block/green_led",
+    "particle": "chemicraft:block/green_led"
+  }
+}

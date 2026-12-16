@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "eee"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:resistor",
+    "c": "chemicraft:transistor",
+    "d": "chemicraft:diode",
+    "e": "minecraft:quartz"
+  },
+  "result": {
+    "id": "chemicraft:sensor_microchip",
+    "count": 1
+  }
+}

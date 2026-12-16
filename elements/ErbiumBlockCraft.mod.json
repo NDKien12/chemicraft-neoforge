@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ErbiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot",
+      "CUSTOM:ErbiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfLanthanum",
+    "name": "erbium_block_craft",
+    "namespace": "mod"
+  }
+}

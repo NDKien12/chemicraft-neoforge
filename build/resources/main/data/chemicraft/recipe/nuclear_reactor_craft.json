@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc",
+    "adc",
+    "efe"
+  ],
+  "key": {
+    "a": "chemicraft:nuclear_fuel_rod",
+    "b": "chemicraft:californium_nugget",
+    "c": "chemicraft:nuclear_control_rod",
+    "d": "minecraft:water_bucket",
+    "e": "chemicraft:lead_ingot",
+    "f": "chemicraft:steel_ingot"
+  },
+  "result": {
+    "id": "chemicraft:nuclear_reactor",
+    "count": 1
+  }
+}

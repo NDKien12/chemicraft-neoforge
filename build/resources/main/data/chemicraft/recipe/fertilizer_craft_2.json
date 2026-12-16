@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:potassium_chloride",
+    "chemicraft:phosphoric_acid",
+    "chemicraft:ammonium_chloride"
+  ],
+  "result": {
+    "id": "chemicraft:fertilizer",
+    "count": 3
+  }
+}

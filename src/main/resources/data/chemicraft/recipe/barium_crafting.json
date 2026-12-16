@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot",
+    "chemicraft:baryte"
+  ],
+  "result": {
+    "id": "chemicraft:barium_ingot",
+    "count": 1
+  }
+}

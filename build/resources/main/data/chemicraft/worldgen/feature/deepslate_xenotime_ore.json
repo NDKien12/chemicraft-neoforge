@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:ore",
+  "size": 3,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "stone_ore_replaceables"
+      },
+      "state": "chemicraft:deepslate_xenotime_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:deepslate"
+      },
+      "state": "chemicraft:deepslate_xenotime_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:tuff"
+      },
+      "state": "chemicraft:deepslate_xenotime_ore"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:boron_trioxide",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:boron_powder",
+    "count": 1
+  }
+}

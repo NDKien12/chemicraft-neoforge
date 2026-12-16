@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/fluorescent_lamp",
+  "textures": {
+    "all": "chemicraft:block/carbon_block",
+    "particle": "chemicraft:block/carbon_block",
+    "0": "chemicraft:block/carbon_block",
+    "1": "minecraft:block/quartz_block_bottom"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_post",
+  "textures": {
+    "wall": "chemicraft:block/cobalt_blue_bricks",
+    "particle": "chemicraft:block/cobalt_blue_bricks"
+  }
+}

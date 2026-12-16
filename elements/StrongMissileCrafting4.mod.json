@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:Carbon",
+      "CUSTOM:Propane"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:Carbon",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:AluminumIngot",
+      "Items.GUNPOWDER",
+      "CUSTOM:Carbon",
+      "CUSTOM:Propane",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:Missile",
+    "name": "strong_missile_crafting_4",
+    "namespace": "mod"
+  }
+}

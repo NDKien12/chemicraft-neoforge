@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Xenotime",
+      "CUSTOM:MagnesiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Xenotime",
+      "CUSTOM:MagnesiumIngot",
+      "",
+      "CUSTOM:Xenotime",
+      "CUSTOM:MagnesiumIngot",
+      "",
+      "",
+      "CUSTOM:MagnesiumIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:YttriumIngot",
+    "name": "yttrium_obtain_2",
+    "namespace": "mod"
+  }
+}

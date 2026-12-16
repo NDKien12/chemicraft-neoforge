@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "chemicraft:tungsten_helmet",
+    "chemicraft:titanium_armor_helmet",
+    "chemicraft:steel_armor_helmet"
+  ]
+}

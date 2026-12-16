@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/tin_block",
+    "up": "chemicraft:block/tin_block",
+    "north": "chemicraft:block/tin_block",
+    "east": "chemicraft:block/tin_block",
+    "south": "chemicraft:block/tin_block",
+    "west": "chemicraft:block/tin_block",
+    "particle": "chemicraft:block/tin_block"
+  }
+}

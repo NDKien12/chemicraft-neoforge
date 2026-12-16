@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/tin_can",
+  "textures": {
+    "all": "chemicraft:block/tin_can",
+    "particle": "chemicraft:block/tin_can",
+    "0": "chemicraft:block/tin_can"
+  }
+}

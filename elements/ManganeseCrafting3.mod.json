@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 9,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Pyroluxite",
+      "CUSTOM:PotassiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:Pyroluxite",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:ManganeseIngot",
+    "name": "manganese_crafting_3",
+    "namespace": "mod"
+  }
+}

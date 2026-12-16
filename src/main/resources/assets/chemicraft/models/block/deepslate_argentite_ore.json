@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/deepslate_argentite_ore",
+    "up": "chemicraft:block/deepslate_argentite_ore",
+    "north": "chemicraft:block/deepslate_argentite_ore",
+    "east": "chemicraft:block/deepslate_argentite_ore",
+    "south": "chemicraft:block/deepslate_argentite_ore",
+    "west": "chemicraft:block/deepslate_argentite_ore",
+    "particle": "chemicraft:block/deepslate_argentite_ore"
+  }
+}

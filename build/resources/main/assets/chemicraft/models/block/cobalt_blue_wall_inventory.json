@@ -1,0 +1,7 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "chemicraft:block/cobalt_blue_block",
+    "particle": "chemicraft:block/cobalt_blue_block"
+  }
+}

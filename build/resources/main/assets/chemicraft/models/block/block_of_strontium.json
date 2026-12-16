@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/strontium_block",
+    "up": "chemicraft:block/strontium_block",
+    "north": "chemicraft:block/strontium_block",
+    "east": "chemicraft:block/strontium_block",
+    "south": "chemicraft:block/strontium_block",
+    "west": "chemicraft:block/strontium_block",
+    "particle": "chemicraft:block/strontium_block"
+  }
+}

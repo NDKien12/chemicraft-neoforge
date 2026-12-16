@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:NiobiumIngot",
+      "CUSTOM:OxygenBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:NiobiumIngot",
+      "CUSTOM:OxygenBottle",
+      "",
+      "CUSTOM:NiobiumIngot",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:OxygenBottle",
+      "",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:OxygenBottle"
+    ],
+    "recipeReturnStack": "CUSTOM:NiobiumPentoxide",
+    "name": "nb_2_o_5_crafting",
+    "namespace": "mod"
+  }
+}

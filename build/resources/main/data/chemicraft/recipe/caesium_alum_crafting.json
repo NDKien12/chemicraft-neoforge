@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:pollucite",
+    "chemicraft:sulfuric_acid"
+  ],
+  "result": {
+    "id": "chemicraft:caesium_alum",
+    "count": 1
+  }
+}

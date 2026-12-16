@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/silver_block",
+    "up": "chemicraft:block/silver_block",
+    "north": "chemicraft:block/silver_block",
+    "east": "chemicraft:block/silver_block",
+    "south": "chemicraft:block/silver_block",
+    "west": "chemicraft:block/silver_block",
+    "particle": "chemicraft:block/silver_block"
+  }
+}

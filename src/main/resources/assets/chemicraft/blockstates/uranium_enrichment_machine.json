@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "chemicraft:block/uranium_enrichment_machine"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:blue_dye"
+  ],
+  "result": {
+    "id": "chemicraft:blue_plastic",
+    "count": 1
+  }
+}

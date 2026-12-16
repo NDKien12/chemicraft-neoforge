@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "chemicraft:aluminum_ingot",
+    "c": "chemicraft:carbon"
+  },
+  "result": {
+    "id": "chemicraft:resistor",
+    "count": 3
+  }
+}

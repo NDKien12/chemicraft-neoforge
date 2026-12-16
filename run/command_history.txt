@@ -1,0 +1,50 @@
+/locate biome chemicraft:salt_flat
+/tp @s 1470 72 1434
+/tp @s 100000 100 100000
+/locate biome minecraft:desert
+/tp @s 98560 66 98688
+/locate biome chemicraft:salt_flat
+/tp @s 97841 134 97760
+/time set minecraft:night
+/tp 1000000 100 1000000
+/effect clear
+/clear
+/dialog clear
+/dialog clear @a
+/locate structure chemicraft:abandoned_government_building
+/effect clear
+/time set minecraft:day
+/clear
+/fill -53 -61 -25 -44 -61 4 chemicraft:salt_block
+/fill -44 -56 -25 -50 -56 3 minecraft:dark_oak_stairs replace minecraft:spruce_stairs
+/give Dev minecraft:debug_stick
+/fill -46 -55 -23 -48 -55 1 minecraft:dark_oak_slab
+/loot insert -48 -60 -1 loot chemicraft:chests/salt_mine
+/loot insert -48 -60 -3 loot chemicraft:chests/salt_mine
+/loot insert -48 -59 -5 loot chemicraft:chests/salt_mine
+/loot spawn ~ ~ ~ loot chemicraft:chests/salt_mine
+/loot insert ~ ~ ~ loot chemicraft:chests/salt_mine
+/summon chest_minecart ~ ~ ~ {LootTable:"chemicraft:chests/salt_mine_chest"}
+/summon chest_minecart ~ ~ ~ {LootTable:"chemicraft:chests/salt_mine"}
+/loot insert -53 -60 -4 loot chemicraft:chests/salt_mine
+/loot insert -53 -60 -5 loot chemicraft:chests/salt_mine
+/loot insert -53 -60 -6 loot chemicraft:chests/salt_mine
+/loot insert -53 -59 -14 loot chemicraft:chests/salt_mine
+/loot insert -53 -60 -14 loot chemicraft:chests/salt_mine
+/loot insert -53 -60 -15 loot chemicraft:chests/salt_mine
+/clear
+/locate structure chemicraft:abandoned_salt_mine
+/tp @s -976 ~ -560
+/tp Dev 2000000 10000 2000000
+/tp ~ 100 ~
+/locate structure chemicraft:abandoned_salt_mine
+/tp @s 2000192 ~ 1999904
+/tp @s -30000 100 -30000
+/locate structure chemicraft:abandoned_salt_mine
+/tp @s -30512 ~ -30576
+/time set minecraft:day
+/effect clear
+/clear
+/tick rate 10000
+/tick rate 20
+/effect give Dev minecraft:night_vision infinite 1 true

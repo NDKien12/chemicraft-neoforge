@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/sodium_block",
+    "up": "chemicraft:block/sodium_block",
+    "north": "chemicraft:block/sodium_block",
+    "east": "chemicraft:block/sodium_block",
+    "south": "chemicraft:block/sodium_block",
+    "west": "chemicraft:block/sodium_block",
+    "particle": "chemicraft:block/sodium_block"
+  }
+}

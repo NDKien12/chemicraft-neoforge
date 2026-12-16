@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,id=1": {
+      "model": "chemicraft:block/modem_0"
+    },
+    "facing=north,id=2": {
+      "model": "chemicraft:block/modem_1"
+    },
+    "facing=north,id=3": {
+      "model": "chemicraft:block/modem_2"
+    },
+    "facing=north,id=4": {
+      "model": "chemicraft:block/modem_3"
+    },
+    "facing=east,id=1": {
+      "model": "chemicraft:block/modem_0",
+      "y": 90
+    },
+    "facing=east,id=2": {
+      "model": "chemicraft:block/modem_1",
+      "y": 90
+    },
+    "facing=east,id=3": {
+      "model": "chemicraft:block/modem_2",
+      "y": 90
+    },
+    "facing=east,id=4": {
+      "model": "chemicraft:block/modem_3",
+      "y": 90
+    },
+    "facing=south,id=1": {
+      "model": "chemicraft:block/modem_0",
+      "y": 180
+    },
+    "facing=south,id=2": {
+      "model": "chemicraft:block/modem_1",
+      "y": 180
+    },
+    "facing=south,id=3": {
+      "model": "chemicraft:block/modem_2",
+      "y": 180
+    },
+    "facing=south,id=4": {
+      "model": "chemicraft:block/modem_3",
+      "y": 180
+    },
+    "facing=west,id=1": {
+      "model": "chemicraft:block/modem_0",
+      "y": 270
+    },
+    "facing=west,id=2": {
+      "model": "chemicraft:block/modem_1",
+      "y": 270
+    },
+    "facing=west,id=3": {
+      "model": "chemicraft:block/modem_2",
+      "y": 270
+    },
+    "facing=west,id=4": {
+      "model": "chemicraft:block/modem_3",
+      "y": 270
+    }
+  }
+}

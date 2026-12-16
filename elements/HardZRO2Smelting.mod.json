@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:ZirconiumDioxide"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:ZirconiumDioxide",
+    "smeltingReturnStack": "CUSTOM:HardenedZirconiumDioxide",
+    "name": "hard_zro_2_smelting",
+    "namespace": "mod"
+  }
+}

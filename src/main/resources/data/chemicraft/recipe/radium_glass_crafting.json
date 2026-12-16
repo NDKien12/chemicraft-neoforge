@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": "chemicraft:sulfur_powder",
+    "b": "chemicraft:radium_scrap",
+    "c": "chemicraft:borosilicate_glass",
+    "d": "chemicraft:zinc_ingot"
+  },
+  "result": {
+    "id": "chemicraft:radium_glass",
+    "count": 1
+  }
+}

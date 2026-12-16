@@ -1,0 +1,24 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:TungstenIngot",
+      "CUSTOM:RheniumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": "CUSTOM:TungstenIngot",
+    "smithingInputAdditionStack": "CUSTOM:RheniumIngot",
+    "smithingInputTemplateStack": "Items.DIAMOND_AXE",
+    "smithingReturnStack": "CUSTOM:TungstenAxe",
+    "name": "tungsten_axe_craft",
+    "namespace": "mod"
+  }
+}

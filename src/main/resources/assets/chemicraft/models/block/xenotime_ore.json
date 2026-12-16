@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/xenotime_ore",
+    "up": "chemicraft:block/xenotime_ore",
+    "north": "chemicraft:block/xenotime_ore",
+    "east": "chemicraft:block/xenotime_ore",
+    "south": "chemicraft:block/xenotime_ore",
+    "west": "chemicraft:block/xenotime_ore",
+    "particle": "chemicraft:block/xenotime_ore"
+  }
+}

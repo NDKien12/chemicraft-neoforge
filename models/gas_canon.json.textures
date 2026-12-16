@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:black_concrete",
+        "1": "minecraft:stonecutter_bottom"
+      }
+    }
+  }
+}

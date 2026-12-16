@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "cd",
+    "ef"
+  ],
+  "key": {
+    "a": "chemicraft:boron_powder",
+    "b": "chemicraft:nickel_ingot",
+    "c": "minecraft:iron_ingot",
+    "d": "chemicraft:neodymium_ingot",
+    "e": "chemicraft:dysprosium_ingot",
+    "f": "chemicraft:praseodymium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:neodymium_magnet",
+    "count": 8
+  }
+}

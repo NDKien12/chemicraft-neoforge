@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "chemicraft:block_of_barium"
+  },
+  "result": {
+    "id": "chemicraft:barium_ingot",
+    "count": 9
+  }
+}

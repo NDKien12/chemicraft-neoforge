@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "chemicraft:toolsmith/1/metal_trade_7",
+    "chemicraft:toolsmith/1/metal_trade_4",
+    "chemicraft:toolsmith/1/metal_trade_5",
+    "chemicraft:toolsmith/1/metal_trade_6"
+  ]
+}

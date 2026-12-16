@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Aquamarine"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine",
+      "CUSTOM:Aquamarine"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfAquamarine",
+    "name": "aquamarine_block_craft",
+    "namespace": "mod"
+  }
+}

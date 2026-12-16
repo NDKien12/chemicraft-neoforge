@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:uranium_235_hexafluoride_gas",
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot",
+    "chemicraft:sodium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:uranium_235",
+    "count": 1
+  }
+}

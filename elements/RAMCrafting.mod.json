@@ -1,0 +1,37 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SensorMicrochip",
+      "Items.GOLD_NUGGET",
+      "Items.COPPER_NUGGET",
+      "Items.QUARTZ",
+      "Items.REDSTONE",
+      "CUSTOM:AluminumFoil",
+      "CUSTOM:PolyvinylChloridePlastic"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "Items.COPPER_NUGGET",
+      "CUSTOM:PolyvinylChloridePlastic",
+      "CUSTOM:SensorMicrochip",
+      "CUSTOM:SensorMicrochip",
+      "Items.QUARTZ",
+      "Items.REDSTONE",
+      "Items.GOLD_NUGGET",
+      "CUSTOM:AluminumFoil",
+      "CUSTOM:SensorMicrochip"
+    ],
+    "recipeReturnStack": "CUSTOM:RAM",
+    "name": "ram_crafting",
+    "namespace": "mod"
+  }
+}

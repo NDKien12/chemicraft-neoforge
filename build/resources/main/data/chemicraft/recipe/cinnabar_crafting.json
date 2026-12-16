@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:mercury_bottle",
+    "chemicraft:sulfur_powder"
+  ],
+  "result": {
+    "id": "chemicraft:cinnabar",
+    "count": 1
+  }
+}

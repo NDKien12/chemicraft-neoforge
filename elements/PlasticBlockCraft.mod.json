@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolyethylenePlastic"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PolyethylenePlastic",
+      "CUSTOM:PolyethylenePlastic",
+      "",
+      "CUSTOM:PolyethylenePlastic",
+      "CUSTOM:PolyethylenePlastic",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfPlastic",
+    "name": "plastic_block_craft",
+    "namespace": "mod"
+  }
+}

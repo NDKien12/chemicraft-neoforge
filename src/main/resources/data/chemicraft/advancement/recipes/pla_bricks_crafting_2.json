@@ -1,0 +1,197 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemicraft:pla_bricks_crafting_2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_ingredient_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:white_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:light_gray_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_2": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:gray_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_3": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:black_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_4": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:red_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_5": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:orange_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_6": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:yellow_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_7": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:lime_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_8": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:green_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_9": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:cyan_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_10": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:light_blue_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_11": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:blue_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_12": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:purple_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_13": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:magenta_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_14": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:pink_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_ingredient_15": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:brown_pla_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredient_0",
+      "has_ingredient_1",
+      "has_ingredient_2",
+      "has_ingredient_3",
+      "has_ingredient_4",
+      "has_ingredient_5",
+      "has_ingredient_6",
+      "has_ingredient_7",
+      "has_ingredient_8",
+      "has_ingredient_9",
+      "has_ingredient_10",
+      "has_ingredient_11",
+      "has_ingredient_12",
+      "has_ingredient_13",
+      "has_ingredient_14",
+      "has_ingredient_15"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemicraft:pla_bricks_crafting_2"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sulfuric_acid",
+    "chemicraft:spondumene"
+  ],
+  "result": {
+    "id": "chemicraft:lithium_ingot",
+    "count": 1
+  }
+}

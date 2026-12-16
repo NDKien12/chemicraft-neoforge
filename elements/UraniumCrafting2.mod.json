@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:YellowCake",
+      "CUSTOM:PotassiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:YellowCake",
+      "CUSTOM:PotassiumIngot",
+      "",
+      "CUSTOM:PotassiumIngot",
+      "CUSTOM:PotassiumIngot",
+      "",
+      "",
+      "CUSTOM:PotassiumIngot",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:UraniumIngot",
+    "name": "uranium_crafting_2",
+    "namespace": "mod"
+  }
+}

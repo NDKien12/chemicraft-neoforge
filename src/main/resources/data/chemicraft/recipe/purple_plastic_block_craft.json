@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:purple_dye",
+    "minecraft:purple_dye",
+    "minecraft:purple_dye",
+    "minecraft:purple_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:purple_dye",
+    "minecraft:purple_dye",
+    "minecraft:purple_dye",
+    "minecraft:purple_dye"
+  ],
+  "result": {
+    "id": "chemicraft:purple_plastic",
+    "count": 1
+  }
+}

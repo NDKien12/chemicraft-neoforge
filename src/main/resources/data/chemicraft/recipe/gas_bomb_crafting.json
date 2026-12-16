@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "chemicraft:titanium_ingot",
+    "b": "chemicraft:aluminum_ingot",
+    "c": "chemicraft:fluorine_bottle"
+  },
+  "result": {
+    "id": "chemicraft:gas_bomb",
+    "count": 1
+  }
+}

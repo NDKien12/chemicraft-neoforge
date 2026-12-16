@@ -1,0 +1,46 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WhitePLABlock",
+      "CUSTOM:LightGrayPLABlock",
+      "CUSTOM:GrayPLABlock",
+      "CUSTOM:BlackPLABlock",
+      "CUSTOM:RedPLABlock",
+      "CUSTOM:OrangePLABlock",
+      "CUSTOM:YellowPLABlock",
+      "CUSTOM:LimePLABlock",
+      "CUSTOM:GreenPLABlock",
+      "CUSTOM:CyanPLABlock",
+      "CUSTOM:LightBluePLABlock",
+      "CUSTOM:BluePLABlock",
+      "CUSTOM:PurplePLABlock",
+      "CUSTOM:MagentaPLABlock",
+      "CUSTOM:PinkPLABlock",
+      "CUSTOM:BrownPLABlock"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BrownPLABlock",
+      "CUSTOM:BrownPLABlock",
+      "",
+      "CUSTOM:BrownPLABlock",
+      "CUSTOM:BrownPLABlock",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:BrownPLABricks",
+    "name": "pla_bricks_crafting_5",
+    "namespace": "mod"
+  }
+}

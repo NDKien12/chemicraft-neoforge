@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "id": "chemicraft:cyan_plastic",
+    "count": 1
+  }
+}

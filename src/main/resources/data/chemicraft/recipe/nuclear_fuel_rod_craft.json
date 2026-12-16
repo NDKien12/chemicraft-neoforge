@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "chemicraft:uranium_238",
+    "b": "chemicraft:uranium_235"
+  },
+  "result": {
+    "id": "chemicraft:nuclear_fuel_rod",
+    "count": 1
+  }
+}

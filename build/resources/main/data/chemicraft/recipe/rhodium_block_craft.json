@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:rhodium_ingot"
+  },
+  "result": {
+    "id": "chemicraft:block_of_rhodium",
+    "count": 1
+  }
+}

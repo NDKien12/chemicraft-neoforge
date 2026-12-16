@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_nugget",
+    "chemicraft:polyvinyl_chloride_plastic",
+    "chemicraft:sensor_microchip",
+    "chemicraft:sensor_microchip",
+    "minecraft:quartz",
+    "minecraft:redstone",
+    "minecraft:gold_nugget",
+    "chemicraft:aluminum_foil",
+    "chemicraft:sensor_microchip"
+  ],
+  "result": {
+    "id": "chemicraft:ram",
+    "count": 16
+  }
+}

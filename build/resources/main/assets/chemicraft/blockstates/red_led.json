@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "texture=0": {
+      "model": "chemicraft:block/red_led_0"
+    },
+    "texture=1": {
+      "model": "chemicraft:block/red_led_1"
+    },
+    "texture=2": {
+      "model": "chemicraft:block/red_led_2"
+    },
+    "texture=3": {
+      "model": "chemicraft:block/red_led_3"
+    },
+    "texture=4": {
+      "model": "chemicraft:block/red_led_4"
+    },
+    "texture=5": {
+      "model": "chemicraft:block/red_led_5"
+    }
+  }
+}

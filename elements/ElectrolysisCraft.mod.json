@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:LithiumIonBattery",
+      "Items.REDSTONE",
+      "Items.COAL#0",
+      "CUSTOM:CopperIISulfate"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.REDSTONE",
+      "CUSTOM:LithiumIonBattery",
+      "Items.REDSTONE",
+      "Items.COAL#0",
+      "Blocks.GLASS",
+      "Items.COAL#0",
+      "Blocks.STONE_SLAB#0",
+      "Items.WATER_BUCKET",
+      "CUSTOM:CopperIISulfate"
+    ],
+    "recipeReturnStack": "CUSTOM:ElectrolysisMachine",
+    "name": "electrolysis_craft",
+    "namespace": "mod"
+  }
+}

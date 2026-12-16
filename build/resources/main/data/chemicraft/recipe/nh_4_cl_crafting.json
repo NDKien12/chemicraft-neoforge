@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:hydrochloric_acid",
+    "chemicraft:ammonia_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:ammonium_chloride",
+    "count": 2
+  }
+}

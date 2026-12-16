@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "chemicraft:aluminum_ingot",
+    "b": "minecraft:quartz",
+    "c": "chemicraft:transistor",
+    "d": "chemicraft:steel_ingot",
+    "e": "chemicraft:caesium_ingot",
+    "f": "chemicraft:resistor",
+    "g": "chemicraft:magnetified_rare_earth_magnet",
+    "h": "minecraft:redstone",
+    "i": "chemicraft:diode"
+  },
+  "result": {
+    "id": "chemicraft:atomic_timer",
+    "count": 1
+  }
+}

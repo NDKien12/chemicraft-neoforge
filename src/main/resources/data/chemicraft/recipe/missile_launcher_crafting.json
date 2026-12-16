@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    "bcb",
+    "a a"
+  ],
+  "key": {
+    "a": "chemicraft:titanium_ingot",
+    "b": "chemicraft:steel_ingot",
+    "c": "chemicraft:aluminum_ingot"
+  },
+  "result": {
+    "id": "chemicraft:missile_launcher",
+    "count": 1
+  }
+}

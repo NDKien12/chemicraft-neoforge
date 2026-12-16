@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chemicraft:block/neon_light_stick"
+    },
+    "facing=east": {
+      "model": "chemicraft:block/neon_light_stick",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chemicraft:block/neon_light_stick",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chemicraft:block/neon_light_stick",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "chemicraft:block/neon_light_stick",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "chemicraft:block/neon_light_stick",
+      "x": 90
+    }
+  }
+}

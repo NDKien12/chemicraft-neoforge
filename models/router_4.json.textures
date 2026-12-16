@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "black_qled",
+        "1": "nuclear_reactor_2",
+        "2": "blue_qled"
+      }
+    }
+  }
+}

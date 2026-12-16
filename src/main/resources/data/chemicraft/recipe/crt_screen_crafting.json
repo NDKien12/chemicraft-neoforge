@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "chemicraft:yttrium_ingot",
+    "b": "chemicraft:oxygen_bottle",
+    "c": "chemicraft:europium_ingot",
+    "d": "chemicraft:zinc_ingot",
+    "e": "minecraft:redstone",
+    "f": "minecraft:copper_ingot",
+    "g": "chemicraft:sulfur_powder",
+    "h": "minecraft:glass",
+    "i": "chemicraft:silicon_ingot"
+  },
+  "result": {
+    "id": "chemicraft:crt_screen",
+    "count": 1
+  }
+}

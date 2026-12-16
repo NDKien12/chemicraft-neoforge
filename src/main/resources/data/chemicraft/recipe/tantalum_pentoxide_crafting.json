@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:tantalum_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:tantalum_ingot",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:tantalum_pentoxide",
+    "count": 2
+  }
+}

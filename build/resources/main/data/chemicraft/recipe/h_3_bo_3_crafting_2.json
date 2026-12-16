@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sulfuric_acid",
+    "chemicraft:borax"
+  ],
+  "result": {
+    "id": "chemicraft:boric_acid",
+    "count": 1
+  }
+}

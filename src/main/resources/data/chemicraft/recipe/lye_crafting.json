@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_ingot",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "chemicraft:soda_lye",
+    "count": 4
+  }
+}

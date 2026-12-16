@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Methane",
+      "CUSTOM:Ethane",
+      "CUSTOM:Propane",
+      "CUSTOM:Ethanol"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Methane",
+      "CUSTOM:Ethane",
+      "CUSTOM:Propane",
+      "CUSTOM:Methane",
+      "CUSTOM:Ethane",
+      "CUSTOM:Propane",
+      "CUSTOM:Ethanol",
+      "CUSTOM:Ethanol",
+      "CUSTOM:Ethanol"
+    ],
+    "recipeReturnStack": "CUSTOM:Gasoline",
+    "name": "gasoline_crafting",
+    "namespace": "mod"
+  }
+}

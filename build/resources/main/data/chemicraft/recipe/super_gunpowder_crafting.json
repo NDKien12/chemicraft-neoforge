@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "chemicraft:ammonium_nitrate"
+  ],
+  "result": {
+    "id": "chemicraft:super_gunpowder",
+    "count": 2
+  }
+}

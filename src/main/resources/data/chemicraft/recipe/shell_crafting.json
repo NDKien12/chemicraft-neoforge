@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " a "
+  ],
+  "key": {
+    "a": "chemicraft:steel_ingot",
+    "b": "chemicraft:titanium_ingot",
+    "c": "chemicraft:super_gunpowder"
+  },
+  "result": {
+    "id": "chemicraft:shell",
+    "count": 2
+  }
+}

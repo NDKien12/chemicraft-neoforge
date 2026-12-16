@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye",
+    "minecraft:magenta_dye"
+  ],
+  "result": {
+    "id": "chemicraft:magenta_plastic",
+    "count": 1
+  }
+}

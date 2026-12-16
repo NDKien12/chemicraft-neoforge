@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:lime_dye",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye"
+  ],
+  "result": {
+    "id": "chemicraft:lime_plastic",
+    "count": 1
+  }
+}

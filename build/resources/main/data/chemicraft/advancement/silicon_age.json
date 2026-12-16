@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "chemicraft:silicon_ingot"
+    },
+    "title": {
+      "translate": "advancements.silicon_age.title"
+    },
+    "description": {
+      "translate": "advancements.silicon_age.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "silicon_age_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "chemicraft:silicon_ingot",
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "chemicraft:chemicraft"
+}

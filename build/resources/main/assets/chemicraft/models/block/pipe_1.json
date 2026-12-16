@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/pipe_filled",
+  "textures": {
+    "all": "chemicraft:block/pipes",
+    "particle": "chemicraft:block/pipes",
+    "1": "chemicraft:block/pipes",
+    "2": "chemicraft:block/gas"
+  }
+}

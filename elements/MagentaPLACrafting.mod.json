@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolylacticAcidPlastic",
+      "Items.DYE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic",
+      "Items.DYE#13",
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic",
+      "CUSTOM:PolylacticAcidPlastic"
+    ],
+    "recipeReturnStack": "CUSTOM:MagentaPLABlock",
+    "name": "magenta_pla_crafting",
+    "namespace": "mod"
+  }
+}

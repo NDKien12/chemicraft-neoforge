@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_food=false": {
+      "model": "chemicraft:block/tin_can_0"
+    },
+    "has_food=true": {
+      "model": "chemicraft:block/tin_can_1"
+    }
+  }
+}

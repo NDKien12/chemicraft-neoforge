@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": "chemicraft:sulfur_trioxide",
+    "b": "minecraft:torch",
+    "c": "chemicraft:copper_oxide"
+  },
+  "result": {
+    "id": "chemicraft:green_torch",
+    "count": 3
+  }
+}

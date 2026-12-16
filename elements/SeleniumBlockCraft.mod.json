@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Selenium"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium",
+      "CUSTOM:Selenium"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfSelenium",
+    "name": "selenium_block_craft",
+    "namespace": "mod"
+  }
+}

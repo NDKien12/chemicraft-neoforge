@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/sylvite_ore",
+    "up": "chemicraft:block/sylvite_ore",
+    "north": "chemicraft:block/sylvite_ore",
+    "east": "chemicraft:block/sylvite_ore",
+    "south": "chemicraft:block/sylvite_ore",
+    "west": "chemicraft:block/sylvite_ore",
+    "particle": "chemicraft:block/sylvite_ore"
+  }
+}

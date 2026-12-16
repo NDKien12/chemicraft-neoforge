@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "a a",
+    " a "
+  ],
+  "key": {
+    "a": "chemicraft:hardened_zirconium_dioxide"
+  },
+  "result": {
+    "id": "chemicraft:blade",
+    "count": 5
+  }
+}

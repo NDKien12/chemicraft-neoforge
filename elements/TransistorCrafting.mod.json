@@ -1,0 +1,35 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PTypeSemiconductor",
+      "CUSTOM:NTypeSemiconductor",
+      "CUSTOM:AluminumIngot",
+      "Items.QUARTZ",
+      "Items.REDSTONE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PTypeSemiconductor",
+      "Items.QUARTZ",
+      "CUSTOM:NTypeSemiconductor",
+      "CUSTOM:PTypeSemiconductor",
+      "Items.REDSTONE",
+      "CUSTOM:NTypeSemiconductor",
+      "CUSTOM:PTypeSemiconductor",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:NTypeSemiconductor"
+    ],
+    "recipeReturnStack": "CUSTOM:Transistor",
+    "name": "transistor_crafting",
+    "namespace": "mod"
+  }
+}

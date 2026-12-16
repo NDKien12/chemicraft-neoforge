@@ -1,0 +1,24 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:Borax"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": "CUSTOM:SteelIngot",
+    "smithingInputAdditionStack": "CUSTOM:Borax",
+    "smithingInputTemplateStack": "Items.IRON_HELMET",
+    "smithingReturnStack": "CUSTOM:SteelArmor.helmet",
+    "name": "steel_helmet_craft",
+    "namespace": "mod"
+  }
+}

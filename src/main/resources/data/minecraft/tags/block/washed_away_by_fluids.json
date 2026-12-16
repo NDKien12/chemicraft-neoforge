@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "chemicraft:yellow_torch",
+    "chemicraft:halogen_gas",
+    "chemicraft:green_torch",
+    "chemicraft:nuclear_explosion",
+    "chemicraft:purple_torch",
+    "chemicraft:orange_torch",
+    "chemicraft:red_torch",
+    "chemicraft:blue_torch"
+  ]
+}

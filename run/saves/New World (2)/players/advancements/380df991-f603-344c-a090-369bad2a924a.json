@@ -1,0 +1,305 @@
+{
+  "chemicraft:acquire_software": {
+    "criteria": {
+      "acquire_software_1": "2026-12-16 17:21:23 +0700"
+    },
+    "done": false
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:meadow": "2026-12-16 17:18:40 +0700",
+      "minecraft:stony_shore": "2026-12-16 17:13:56 +0700",
+      "minecraft:plains": "2026-12-16 17:13:58 +0700"
+    },
+    "done": false
+  },
+  "chemicraft:chemicraft": {
+    "criteria": {
+      "chemicraft_2": "2026-12-16 17:21:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/ammonia_crafting": {
+    "criteria": {
+      "has_ingredient_1": "2026-12-16 17:21:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/aquamarine_block_craft": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:18:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-12-16 17:18:55 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-12-16 17:19:03 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/caesium_sulfate_blasting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:20:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/caesium_sulfate_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:20:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/calcium_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:21:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/calcium_crafting_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:21:01 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/carbon_smelting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:18:55 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_spear": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-12-16 17:18:55 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-16 17:13:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/electrolysis_craft": {
+    "criteria": {
+      "has_ingredient_2": "2026-12-16 17:18:55 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/hf_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:21:23 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/lithium_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:21:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-16 17:19:03 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-16 17:19:03 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2026-12-16 17:14:51 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/smelt_aquamarine_for_beoh_2": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:18:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-16 17:17:28 +0700"
+    },
+    "done": true
+  },
+  "chemicraft:recipes/tungsten_crafting": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-16 17:21:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-12-16 17:17:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-16 17:21:33 +0700"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

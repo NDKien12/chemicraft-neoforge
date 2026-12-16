@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/rubidium_block",
+    "up": "chemicraft:block/rubidium_block",
+    "north": "chemicraft:block/rubidium_block",
+    "east": "chemicraft:block/rubidium_block",
+    "south": "chemicraft:block/rubidium_block",
+    "west": "chemicraft:block/rubidium_block",
+    "particle": "chemicraft:block/rubidium_block"
+  }
+}

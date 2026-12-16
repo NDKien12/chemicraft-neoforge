@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ilmenite",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:carbon",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:carbon",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:carbon"
+  ],
+  "result": {
+    "id": "chemicraft:titanium_tetrachloride",
+    "count": 1
+  }
+}

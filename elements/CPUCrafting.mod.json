@@ -1,0 +1,34 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Transistor",
+      "Items.REDSTONE",
+      "CUSTOM:AluminumFoil",
+      "CUSTOM:CopperFoil"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Transistor",
+      "CUSTOM:Transistor",
+      "CUSTOM:Transistor",
+      "CUSTOM:AluminumFoil",
+      "Items.REDSTONE",
+      "CUSTOM:CopperFoil",
+      "CUSTOM:Transistor",
+      "CUSTOM:Transistor",
+      "CUSTOM:Transistor"
+    ],
+    "recipeReturnStack": "CUSTOM:CPU",
+    "name": "cpu_crafting",
+    "namespace": "mod"
+  }
+}

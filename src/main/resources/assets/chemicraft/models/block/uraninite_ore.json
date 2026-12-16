@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/uraninite_ore",
+    "up": "chemicraft:block/uraninite_ore",
+    "north": "chemicraft:block/uraninite_ore",
+    "east": "chemicraft:block/uraninite_ore",
+    "south": "chemicraft:block/uraninite_ore",
+    "west": "chemicraft:block/uraninite_ore",
+    "particle": "chemicraft:block/uraninite_ore"
+  }
+}

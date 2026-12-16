@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": "chemicraft:boron_trioxide",
+    "b": "chemicraft:washing_soda",
+    "c": "minecraft:glass",
+    "d": "chemicraft:alumina"
+  },
+  "result": {
+    "id": "chemicraft:borosilicate_glass",
+    "count": 1
+  }
+}

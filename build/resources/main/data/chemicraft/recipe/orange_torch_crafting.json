@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": "chemicraft:chlorine_bottle",
+    "b": "minecraft:torch",
+    "c": "chemicraft:calcium"
+  },
+  "result": {
+    "id": "chemicraft:orange_torch",
+    "count": 3
+  }
+}

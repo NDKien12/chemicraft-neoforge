@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SulfurPowder",
+      "CUSTOM:OxygenBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:SulfurPowder",
+      "Items.POTIONITEM",
+      "",
+      "CUSTOM:SulfurPowder",
+      "Items.POTIONITEM",
+      "",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:OxygenBottle",
+      "CUSTOM:OxygenBottle"
+    ],
+    "recipeReturnStack": "CUSTOM:SulfuricAcid",
+    "name": "h_2_so_4_crafting_2",
+    "namespace": "mod"
+  }
+}

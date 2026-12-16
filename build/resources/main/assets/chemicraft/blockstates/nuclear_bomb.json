@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chemicraft:block/nuclear_bomb"
+    },
+    "facing=east": {
+      "model": "chemicraft:block/nuclear_bomb",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chemicraft:block/nuclear_bomb",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chemicraft:block/nuclear_bomb",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "chemicraft:block/nuclear_bomb",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "chemicraft:block/nuclear_bomb",
+      "x": 90
+    }
+  }
+}

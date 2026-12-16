@@ -1,0 +1,38 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Carbon",
+      "CUSTOM:BlockOfSteel",
+      "CUSTOM:BlockOfStainlessSteel",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:BlockOfAluminum",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:TitaniumIngot",
+      "Items.REDSTONE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BlockOfStainlessSteel",
+      "CUSTOM:Carbon",
+      "CUSTOM:BlockOfStainlessSteel",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:BlockOfAluminum",
+      "Items.REDSTONE",
+      "CUSTOM:BlockOfAluminum"
+    ],
+    "recipeReturnStack": "CUSTOM:AirSeperator",
+    "name": "as_crafting",
+    "namespace": "mod"
+  }
+}

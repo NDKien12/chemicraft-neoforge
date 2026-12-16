@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/radon_light",
+  "textures": {
+    "all": "chemicraft:block/radon_light",
+    "particle": "chemicraft:block/radon_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/radon_light"
+  }
+}

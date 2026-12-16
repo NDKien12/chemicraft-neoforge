@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chemicraft:block/platinum_statue"
+    },
+    "facing=east": {
+      "model": "chemicraft:block/platinum_statue",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chemicraft:block/platinum_statue",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chemicraft:block/platinum_statue",
+      "y": 270
+    }
+  }
+}

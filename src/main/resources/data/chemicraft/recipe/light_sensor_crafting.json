@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "key": {
+    "a": "chemicraft:silicon_ingot",
+    "b": "chemicraft:atomic_battery",
+    "c": "minecraft:redstone",
+    "d": "chemicraft:transistor",
+    "e": "chemicraft:resistor",
+    "f": "chemicraft:diode",
+    "g": "chemicraft:cadmium_ingot",
+    "h": "minecraft:smooth_stone_slab",
+    "i": "chemicraft:tellurium_powder"
+  },
+  "result": {
+    "id": "chemicraft:light_sensor",
+    "count": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:oxidized_copper"
+  },
+  "result": {
+    "id": "chemicraft:copper_oxide",
+    "count": 9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:cobalt_blue_brick"
+  },
+  "result": {
+    "id": "chemicraft:cobalt_blue_brick_stair",
+    "count": 4
+  }
+}

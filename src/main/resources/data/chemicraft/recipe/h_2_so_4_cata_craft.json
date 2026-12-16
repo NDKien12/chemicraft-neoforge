@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "chemicraft:sulfuric_acid",
+    "b": "chemicraft:borosilicate_glass"
+  },
+  "result": {
+    "id": "chemicraft:sulfuric_acid_catalyst",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:red_dye",
+    "minecraft:red_dye",
+    "minecraft:red_dye",
+    "minecraft:red_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:red_dye",
+    "minecraft:red_dye",
+    "minecraft:red_dye",
+    "minecraft:red_dye"
+  ],
+  "result": {
+    "id": "chemicraft:red_plastic",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:BariumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot",
+      "CUSTOM:BariumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfBarium",
+    "name": "barium_block_craft",
+    "namespace": "mod"
+  }
+}

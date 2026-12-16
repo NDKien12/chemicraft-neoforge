@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:pink_dye",
+    "minecraft:pink_dye",
+    "minecraft:pink_dye",
+    "minecraft:pink_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:pink_dye",
+    "minecraft:pink_dye",
+    "minecraft:pink_dye",
+    "minecraft:pink_dye"
+  ],
+  "result": {
+    "id": "chemicraft:pink_plastic",
+    "count": 1
+  }
+}

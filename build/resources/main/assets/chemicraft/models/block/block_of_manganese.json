@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/manganese_block",
+    "up": "chemicraft:block/manganese_block",
+    "north": "chemicraft:block/manganese_block",
+    "east": "chemicraft:block/manganese_block",
+    "south": "chemicraft:block/manganese_block",
+    "west": "chemicraft:block/manganese_block",
+    "particle": "chemicraft:block/manganese_block"
+  }
+}

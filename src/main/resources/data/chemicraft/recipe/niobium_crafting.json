@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:niobium_pentoxide",
+    "chemicraft:rust",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:niobium_pentoxide",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:niobium_pentoxide",
+    "chemicraft:aluminum_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:niobium_ingot",
+    "count": 6
+  }
+}

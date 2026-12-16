@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potion",
+    "chemicraft:phosphorus_pentoxide"
+  ],
+  "result": {
+    "id": "chemicraft:phosphoric_acid",
+    "count": 2
+  }
+}

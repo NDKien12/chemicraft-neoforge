@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/blue_torch",
+  "textures": {
+    "all": "chemicraft:block/blue_torch",
+    "particle": "chemicraft:block/blue_torch",
+    "torch": "chemicraft:block/blue_torch"
+  }
+}

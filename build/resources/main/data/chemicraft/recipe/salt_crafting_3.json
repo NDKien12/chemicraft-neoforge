@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:soda_lye",
+    "chemicraft:chlorine_bottle",
+    "chemicraft:soda_lye"
+  ],
+  "result": {
+    "id": "chemicraft:table_salt",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye",
+    "chemicraft:block_of_plastic",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye",
+    "minecraft:yellow_dye"
+  ],
+  "result": {
+    "id": "chemicraft:yellow_plastic",
+    "count": 1
+  }
+}

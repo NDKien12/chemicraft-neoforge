@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/cadmium_block",
+    "up": "chemicraft:block/cadmium_block",
+    "north": "chemicraft:block/cadmium_block",
+    "east": "chemicraft:block/cadmium_block",
+    "south": "chemicraft:block/cadmium_block",
+    "west": "chemicraft:block/cadmium_block",
+    "particle": "chemicraft:block/cadmium_block"
+  }
+}

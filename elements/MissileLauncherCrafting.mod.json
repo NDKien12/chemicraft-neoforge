@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:TitaniumIngot",
+      "",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:AluminumIngot",
+      "CUSTOM:SteelIngot",
+      "CUSTOM:TitaniumIngot",
+      "",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:MissileLauncher",
+    "name": "missile_launcher_crafting",
+    "namespace": "mod"
+  }
+}

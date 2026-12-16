@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:EuropiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot",
+      "CUSTOM:EuropiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfLanthanum",
+    "name": "europium_block_craft",
+    "namespace": "mod"
+  }
+}

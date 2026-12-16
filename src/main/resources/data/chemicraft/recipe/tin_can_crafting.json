@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bbb"
+  ],
+  "key": {
+    "a": "chemicraft:tin_ingot",
+    "b": "chemicraft:steel_ingot"
+  },
+  "result": {
+    "id": "chemicraft:tin_can",
+    "count": 1
+  }
+}

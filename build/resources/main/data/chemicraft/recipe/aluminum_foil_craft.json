@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "chemicraft:aluminum_ingot"
+  },
+  "result": {
+    "id": "chemicraft:aluminum_foil",
+    "count": 4
+  }
+}

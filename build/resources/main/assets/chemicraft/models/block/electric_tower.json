@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/electric_tower",
+  "textures": {
+    "all": "minecraft:block/blast_furnace_top",
+    "particle": "minecraft:block/blast_furnace_top",
+    "0": "minecraft:block/blast_furnace_top"
+  }
+}

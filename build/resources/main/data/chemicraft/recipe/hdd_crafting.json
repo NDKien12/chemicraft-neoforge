@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_nugget",
+    "chemicraft:cobalt_ingot",
+    "chemicraft:sensor_microchip",
+    "chemicraft:magnetified_rare_earth_magnet",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:sensor_microchip",
+    "chemicraft:steel_ingot",
+    "minecraft:resin_brick",
+    "chemicraft:sensor_microchip"
+  ],
+  "result": {
+    "id": "chemicraft:hdd",
+    "count": 8
+  }
+}

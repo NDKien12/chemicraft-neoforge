@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SulfuricAcid",
+      "CUSTOM:BorosilicateGlass"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:SulfuricAcid",
+      "",
+      "",
+      "CUSTOM:BorosilicateGlass",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SulfuricAcidCatalyst",
+    "name": "h_2_so_4_cata_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/electromagnet",
+  "textures": {
+    "all": "chemicraft:block/silver_block",
+    "particle": "chemicraft:block/silver_block",
+    "1": "chemicraft:block/red_led_0",
+    "2": "chemicraft:block/silver_block"
+  }
+}

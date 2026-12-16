@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:StrontiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot",
+      "CUSTOM:StrontiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:BlockOfStrontium",
+    "name": "strontium_block_craft",
+    "namespace": "mod"
+  }
+}

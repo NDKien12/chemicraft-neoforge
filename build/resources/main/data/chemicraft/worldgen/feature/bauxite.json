@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:ore",
+  "size": 16,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "stone_ore_replaceables"
+      },
+      "state": "chemicraft:bauxite"
+    },
+    {
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "c:stones"
+      },
+      "state": "chemicraft:bauxite"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:deepslate"
+      },
+      "state": "chemicraft:bauxite"
+    },
+    {
+      "target": {
+        "predicate_type": "blockstate_match",
+        "block_state": "minecraft:tuff"
+      },
+      "state": "chemicraft:bauxite"
+    }
+  ]
+}

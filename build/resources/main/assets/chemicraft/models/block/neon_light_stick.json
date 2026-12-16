@@ -1,0 +1,9 @@
+{
+  "parent": "chemicraft:custom/neon_light",
+  "textures": {
+    "all": "chemicraft:block/neon_light",
+    "particle": "chemicraft:block/neon_light",
+    "0": "minecraft:block/anvil",
+    "1": "chemicraft:block/neon_light"
+  }
+}

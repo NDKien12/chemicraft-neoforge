@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SilverIngot",
+      "Items.REDSTONE",
+      "CUSTOM:HolmiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.REDSTONE",
+      "CUSTOM:SilverIngot",
+      "Items.REDSTONE",
+      "Items.REDSTONE",
+      "CUSTOM:HolmiumIngot",
+      "Items.REDSTONE",
+      "Items.REDSTONE",
+      "CUSTOM:SilverIngot",
+      "Items.REDSTONE"
+    ],
+    "recipeReturnStack": "CUSTOM:Electromagnet",
+    "name": "electromagnet_crafting",
+    "namespace": "mod"
+  }
+}

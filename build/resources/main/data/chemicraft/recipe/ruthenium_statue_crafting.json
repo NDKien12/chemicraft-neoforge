@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "chemicraft:block_of_ruthenium",
+  "result": {
+    "id": "chemicraft:ruthenium_statue",
+    "count": 1
+  }
+}

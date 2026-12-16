@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:sodium_chromate",
+    "chemicraft:carbon",
+    "chemicraft:carbon",
+    "chemicraft:aluminum_ingot",
+    "chemicraft:aluminum_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:chromium_ingot",
+    "count": 2
+  }
+}

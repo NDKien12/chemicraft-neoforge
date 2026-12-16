@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "chemicraft:block/sphalerite",
+    "up": "chemicraft:block/sphalerite",
+    "north": "chemicraft:block/sphalerite",
+    "east": "chemicraft:block/sphalerite",
+    "south": "chemicraft:block/sphalerite",
+    "west": "chemicraft:block/sphalerite",
+    "particle": "chemicraft:block/sphalerite"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Ilmenite",
+      "CUSTOM:Carbon",
+      "CUSTOM:ChlorineBottle"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:Ilmenite",
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:Carbon",
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:Carbon",
+      "CUSTOM:ChlorineBottle",
+      "CUSTOM:Carbon",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:TitaniumTetrachloride",
+    "name": "ticl_4_crafting",
+    "namespace": "mod"
+  }
+}

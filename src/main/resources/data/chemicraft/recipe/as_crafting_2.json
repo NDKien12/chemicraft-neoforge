@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cde",
+    "fff"
+  ],
+  "key": {
+    "a": "chemicraft:block_of_stainless_steel",
+    "b": "chemicraft:alumina",
+    "c": "chemicraft:aluminum_ingot",
+    "d": "chemicraft:steel_ingot",
+    "e": "chemicraft:titanium_ingot",
+    "f": "chemicraft:block_of_aluminum"
+  },
+  "result": {
+    "id": "chemicraft:air_seperator",
+    "count": 1
+  }
+}

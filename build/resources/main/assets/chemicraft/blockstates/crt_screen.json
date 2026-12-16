@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "screen=0": {
+      "model": "chemicraft:block/crt_screen_0"
+    },
+    "screen=1": {
+      "model": "chemicraft:block/crt_screen_1"
+    },
+    "screen=2": {
+      "model": "chemicraft:block/crt_screen"
+    }
+  }
+}

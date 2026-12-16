@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,facing_wall=false": {
+      "model": "chemicraft:block/yellow_torch_0"
+    },
+    "facing=north,facing_wall=true": {
+      "model": "chemicraft:block/yellow_torch_1"
+    },
+    "facing=east,facing_wall=false": {
+      "model": "chemicraft:block/yellow_torch_0",
+      "y": 90
+    },
+    "facing=east,facing_wall=true": {
+      "model": "chemicraft:block/yellow_torch_1",
+      "y": 90
+    },
+    "facing=south,facing_wall=false": {
+      "model": "chemicraft:block/yellow_torch_0",
+      "y": 180
+    },
+    "facing=south,facing_wall=true": {
+      "model": "chemicraft:block/yellow_torch_1",
+      "y": 180
+    },
+    "facing=west,facing_wall=false": {
+      "model": "chemicraft:block/yellow_torch_0",
+      "y": 270
+    },
+    "facing=west,facing_wall=true": {
+      "model": "chemicraft:block/yellow_torch_1",
+      "y": 270
+    }
+  }
+}

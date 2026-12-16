@@ -1,0 +1,8 @@
+{
+  "parent": "chemicraft:custom/orange_torch",
+  "textures": {
+    "all": "chemicraft:block/orange_torch",
+    "particle": "chemicraft:block/orange_torch",
+    "torch": "chemicraft:block/orange_torch"
+  }
+}

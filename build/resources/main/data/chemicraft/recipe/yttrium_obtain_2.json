@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:xenotime",
+    "chemicraft:magnesium_ingot",
+    "chemicraft:xenotime",
+    "chemicraft:magnesium_ingot",
+    "chemicraft:magnesium_ingot"
+  ],
+  "result": {
+    "id": "chemicraft:yttrium_ingot",
+    "count": 2
+  }
+}

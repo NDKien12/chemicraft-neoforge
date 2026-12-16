@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:oxygen_bottle",
+    "chemicraft:borosilicate_glass",
+    "chemicraft:nitrogen_bottle",
+    "chemicraft:indium_ingot",
+    "chemicraft:gallium_ingot",
+    "chemicraft:tin_ingot",
+    "chemicraft:arsenic"
+  ],
+  "result": {
+    "id": "chemicraft:touchscreen",
+    "count": 64
+  }
+}

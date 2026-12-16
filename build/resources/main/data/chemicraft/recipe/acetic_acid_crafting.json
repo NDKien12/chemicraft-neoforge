@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:ethylene",
+    "chemicraft:oxygen_bottle",
+    "chemicraft:palladium_catalyst",
+    "chemicraft:oxygen_bottle"
+  ],
+  "result": {
+    "id": "chemicraft:acetic_acid",
+    "count": 3
+  }
+}

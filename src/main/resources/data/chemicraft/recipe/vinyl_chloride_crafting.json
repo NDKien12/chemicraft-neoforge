@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "chemicraft:acetylene",
+    "chemicraft:hydrochloric_acid",
+    "chemicraft:mercury_chloride_catalyst"
+  ],
+  "result": {
+    "id": "chemicraft:vinyl_chloride",
+    "count": 1
+  }
+}

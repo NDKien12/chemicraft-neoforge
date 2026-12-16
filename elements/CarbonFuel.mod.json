@@ -1,0 +1,13 @@
+{
+  "_fv": 92,
+  "_type": "itemextension",
+  "definition": {
+    "item": "CUSTOM:Carbon",
+    "enableFuel": true,
+    "fuelPower": {
+      "fixedValue": 400.0
+    },
+    "hasDispenseBehavior": false,
+    "compostLayerChance": 0.0
+  }
+}

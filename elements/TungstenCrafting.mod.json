@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:HydrogenBottle",
+      "CUSTOM:TungstenTrioxide"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:TungstenTrioxide",
+      "CUSTOM:HydrogenBottle",
+      "CUSTOM:HydrogenBottle",
+      "",
+      "CUSTOM:HydrogenBottle",
+      "CUSTOM:HydrogenBottle",
+      "",
+      "CUSTOM:HydrogenBottle",
+      "CUSTOM:HydrogenBottle"
+    ],
+    "recipeReturnStack": "CUSTOM:TungstenIngot",
+    "name": "tungsten_crafting",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "chemicraft:potassium_ingot",
+    "b": "chemicraft:pyroluxite"
+  },
+  "result": {
+    "id": "chemicraft:manganese_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "chemicraft:copper_foil",
+    "count": 4
+  }
+}
